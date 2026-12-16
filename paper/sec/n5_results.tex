@@ -1,0 +1,239 @@
+% ======================================================================= 5 THE WARMTH
+\section{The warmth: the galaxy acceleration}
+\label{sec:warmth}
+
+\subsection{The derivation}
+
+The galaxy law \eqref{eq:law} has one scale, $a_0=c/\tau_0$, and the clock postulate G3 says that $\tau_0$ is one full period of the
+imaginary-time circle of the bath in which the echo sits. The premise (P1, P4) supplies that bath: the largest black hole, warm at
+$T_N$, with a real Euclidean circle of period $\beta=\hbar/k_BT_N=2\pi/(c\sqrt\Lambda)$, seen by a geodesic observer at the balance
+point (Sec.~\ref{sec:hole}). Hence
+\begin{equation}
+\tau_0=\frac{\hbar}{k_BT_N}=\frac{2\pi}{c\sqrt\Lambda},\qquad
+\boxed{\;a_0=\frac{c}{\tau_0}=\frac{c^2\sqrt\Lambda}{2\pi}\;}
+\label{eq:a0}
+\end{equation}
+In terms of temperatures the law's variable is
+\begin{equation}
+y=\frac{\gN}{a_0}=\frac{\hbar s}{k_BT_N}=2\pi\,\frac{T_U}{T_N},\qquad T_U=\frac{\hbar\gN}{2\pi ck_B},
+\label{eq:ytemps}
+\end{equation}
+the galaxy's Unruh temperature over the parent's. If the premise holds, the law switches from Newtonian to deep where the galaxy's
+own Unruh bath is $2\pi$ times colder than the black hole it lives in.
+
+\textbf{Origin of the $2\pi$.} The galaxy is an accelerated observer, and its natural clock is its Unruh
+rate, the first Matsubara frequency $s=2\pi k_BT_U/\hbar=\gN/c$. The parent's warmth is read by the freely falling observer at the
+balance point, and that observer's natural clock is the full Euclidean period $\beta=2\pi/(c\sqrt\Lambda)$: one excursion, one side,
+one full return. The law compares the two clocks, $y=s\beta$, so $a_0=c/\beta$. Postulate G3 encodes this pairing of a rate with a
+full period; the $2\pi$ is its physical content.
+
+\textbf{The exact factor in Milgrom's relation.} With $\Lambda=3\Omega_\Lambda H_0^2/c^2$,
+\begin{equation}
+\boxed{\;\frac{a_0}{cH_0}=\frac{\sqrt{3\Omega_\Lambda}}{2\pi}=0.228\;}
+\label{eq:milgrom}
+\end{equation}
+against the classic $1/2\pi=0.159$ and the empty-universe value $\sqrt{\Omega_\Lambda}/2\pi=0.132$, i.e.\
+$a_0=c^2\sqrt{\Lambda/3}/2\pi$ \cite{milgrom1999,milgrom2020}. The measured $1.20\times10^{-10}$ gives 0.183. The factor $\sqrt3$
+between ours and the empty universe's is exactly what the hole adds \eqref{eq:root3}: the Nariai two-plane has curvature $\Lambda$,
+three times that of a plane of empty de Sitter space. The comparison uses the cosmological horizon, the one horizon an empty universe
+has; at full size the hole's own horizon has the same temperature $T_N$.
+
+\textbf{One $\Lambda$.} The warmth and the weight use today's dark-energy density, $\Lambda=8\pi G\rho_{\rm DE}/c^2$ from
+Planck 2018: the headline is $a_0=1.493\times10^{-10}$\,m\,s$^{-2}$.
+
+\subsection{Numbers and data}
+
+Nothing is fitted (Table~\ref{tab:a0}).
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xcccc@{}}
+\toprule
+input & $\sqrt{\Lambda}$ [m$^{-1}$] & $a_0$ [$10^{-10}$\,m\,s$^{-2}$] & $T$ [$10^{-30}$\,K] & period [Gyr] \\
+\midrule
+$\Lambda$, Planck 2018 ($H_0=67.36$, $\Omega_\Lambda=0.6847$): headline & $1.0436\times10^{-26}$ & 1.493 & 3.80 & 63.6 \\
+empty de Sitter, $\sqrt{\Lambda/3}$ (comparison) & $6.025\times10^{-27}$ & 0.862 & 2.20 & 110.2 \\
+\bottomrule
+\end{tabularx}
+\caption{The warmth's numbers. The period is the imaginary-time interval $2\pi/(c\sqrt{\Lambda})$, a property of the state, not a
+duration.}
+\label{tab:a0}
+\end{table}
+
+\textbf{The measured spread.} Measured values of $a_0$ depend on the method (Table~\ref{tab:a0spread}). Ours, 1.493, lies within
+the spread. The spread is set mainly by the stellar mass-to-light convention.
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xl@{}}
+\toprule
+method & $a_0$ [$10^{-10}$\,m\,s$^{-2}$] \\
+\midrule
+MUSE-DARK III, linear fit extrapolated to $z=0$ \cite{ciocan2026} & $1.0\pm0.04$ (95\%) \\
+RAR, McGaugh et al.\ \cite{mcgaugh2016} & $1.20\pm0.02\,({\rm stat})\pm0.24\,({\rm sys})$ \\
+our SPARC protocols \cite{lelli2016}: calibrated best fits; per-galaxy nuisances (mass-to-light ratio, distance, inclination) at
+  $m=0.315$ & 1.19--1.43; $1.244\pm0.056\pm0.24$ \\
+KiDS-1000 deep lensing \cite{brouwer2021} (our blind pilot) & $1.59\,(+0.47/-0.36)$ \\
+MIGHTEE-HI, $z<0.08$ \cite{varasteanu2025} & $1.69\pm0.13$ (1.08--2.06 by method) \\
+\midrule
+this paper, $c^2\sqrt\Lambda/2\pi$ (Planck 2018) & 1.493 \\
+\bottomrule
+\end{tabularx}
+\caption{Measured values of $a_0$ by method. Our SPARC fit gives about 1.23 at $m=0.38$.}
+\label{tab:a0spread}
+\end{table}
+
+\begin{itemize}
+\item \textbf{Comparison of the two readings.} With the full $\pm0.24$ systematic, the $\sqrt\Lambda$ value lies 1.0--1.2$\sigma$
+  above the measured values and the empty-universe $\sqrt{\Lambda/3}$ value 1.4--1.6$\sigma$ below. With the calibrated SPARC protocol
+  (per-galaxy nuisances with priors; published distances, or Hubble-flow distances rescaled to the theory's $H_0$), the best fits span
+  $1.19$--$1.43\times10^{-10}$. This span is the spread over distance treatments, law shapes and subsets, not a confidence interval;
+  each best fit carries a total error of 12--15\% (formal, jackknife and mass-to-light). Against these the $\sqrt\Lambda$ value lies
+  0.3--2.3$\sigma$ high and the empty-universe value 2.4--3.7$\sigma$ low: the calibrated protocol prefers $\sqrt\Lambda$. A
+  zero-parameter protocol prefers 0.90--1.18 and separates neither at its errors; the preferred value depends on the fitting protocol
+  more than on the distance scale. The factor $\sqrt3$ between the two readings is the sharp local test.
+\end{itemize}
+
+Table~\ref{tab:forms} puts the result next to the simple cosmological forms.
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
+\toprule
+form & $a_0$ [$10^{-10}$\,m\,s$^{-2}$] & growth to $z=1$ \\
+\midrule
+$cH_0/2\pi$ (Milgrom's coincidence) \cite{milgrom2020} & 1.042 & $\times1.79$ if $\propto H(z)$ \\
+$c^2\sqrt{\Lambda/3}/2\pi$ (empty de Sitter) \cite{milgrom1999} & 0.862 & $\times1.00$ \\
+$cH_0/6$ (Verlinde) \cite{verlinde2017} & 1.091 & $\times1.79$ if $\propto H(z)$ \\
+$c^2\sqrt\Lambda/2\pi$ (the largest hole, Planck $\Lambda$) & 1.493 & $\times2.61$ (feeding parent, Sec.~\ref{sec:a0time}) \\
+\midrule
+measured \cite{mcgaugh2016} & $1.20\pm0.02\pm0.24$ & --- \\
+\bottomrule
+\end{tabularx}
+\caption{Simple cosmological forms of $a_0$ (Planck 2018: $H_0=67.36$, $\Omega_\Lambda=0.6847$).}
+\label{tab:forms}
+\end{table}
+
+% ======================================================================= 6 THE WEIGHT
+\section{The weight: dark matter at the largest-black-hole limit}
+\label{sec:weight}
+
+\subsection{The result}
+
+\textbf{The dark matter inside our horizon sits exactly at the largest-black-hole limit.} The premise (P3) counts the parent's weight
+as the dark matter inside our dark-energy horizon $\ell$. The mass inside $\ell$ of a dark-matter density
+$\rho_c=\Omega_c\,3H_0^2/8\pi G$ has compactness
+\begin{equation}
+\frac{2GM_{\rm dm}(\ell)}{c^2\ell}=\frac{8\pi G\rho_c\ell^2}{3c^2}=\frac{\Omega_cH_0^2\ell^2}{c^2}=\frac{\Omega_c}{\Omega_\Lambda},
+\label{eq:compdm}
+\end{equation}
+while the largest hole has $2GM_N/(c^2\ell)=2/(3\sqrt3)$ \eqref{eq:bound}. Saturating the bound gives
+\begin{equation}
+\boxed{\;\frac{\Omega_c}{\Omega_{\rm DE}}=\frac{2GM_{\rm dm}(\ell)}{c^2\ell}=\frac{2}{3\sqrt3}=0.38490\;}
+\label{eq:ratio}
+\end{equation}
+No number is fitted: the ratio is derived from the premise. The Schwarzschild radius of the dark matter inside $\ell$ equals the
+Nariai hole's $2GM_N/c^2=0.385\,\ell$, two thirds of its horizon radius $r_N=\ell/\sqrt3$. Numerically (Planck 2018): $\ell=17.54$ billion light years; $M_N=2.163\times10^{22}\,M_\odot$; the dark matter
+inside $\ell$ is $2.171\times10^{22}\,M_\odot$, a ratio of 1.0035.
+
+\textbf{The epoch.} P3 is a statement about today ($z=0$): the ratio equals 0.3849 at the present epoch (P1). Earlier it was larger,
+since dark matter thins as $a^{-3}$ while the dark energy changes slowly: 1.30 at $z=0.5$ and 3.08 at $z=1$ for a constant $\Lambda$
+(1.17 and 2.79 with our dark-energy law).
+
+\textbf{The split.} Only dark matter counts as the parent's weight; ordinary matter is ours (P3). Counting all matter inside $\ell$
+would give 1.196 instead of 1. The excess is the ordinary matter that came through the flush; Sec.~\ref{sec:flush} derives it and
+predicts $1+1/(3\sqrt3)$ times the weight identity, 1.197.
+
+\subsection{Against the data}
+
+\begin{itemize}
+\item Planck 2018 (TT,TE,EE+lowE+lensing) gives $\Omega_c/\Omega_\Lambda=0.3863\pm0.0131$, a pull of $-0.10\sigma$
+  \cite{planck2018vi};
+  Planck+BAO $0.3784\pm0.0099$, $+0.66\sigma$. The error is dominated by $h$ ($\Omega_c=\omega_c/h^2$).
+\item With flatness and Planck's $\omega_b$ and $h$, the same prediction reads $\Omega_m=0.3146$, against the measured
+  $0.3153\pm0.0073$; this is not an independent prediction. The flush (Sec.~\ref{sec:flush}) derives the ordinary share,
+  $\Omega_c/\Omega_{\rm ord}=3\sqrt3$, and the cosmic pie then gives this $\Omega_m$ without Planck's $\omega_b$.
+\item DESI DR2 (Table~\ref{tab:desi}; Table 5 of \cite{desi2025}): every evolving-dark-energy fit lies within $1.6\sigma$. The
+  constant-$\Lambda$ DESI+CMB fit is off by $+3.05\sigma$ in $\Omega_m$. DESI itself disfavours a constant
+  $\Lambda$, at $3.1\sigma$ with the CMB and at 2.8--4.2$\sigma$ with supernovae, and under \LCDM\ its BAO alone are in $2.3\sigma$
+  tension with the CMB \cite{desi2025}. The premise's parent is dynamic.
+\end{itemize}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+fit & $\Omega_m$ measured & $\Omega_m$ predicted & pull & $\Omega_c/\Omega_{\rm DE}$ measured \\
+\midrule
+Planck 2018 alone, \LCDM & $0.3153\pm0.0073$ & 0.3146 & $-0.10\sigma$ & 0.3863 \\
+DESI+CMB, \LCDM & $0.3027\pm0.0036$ & 0.3137 & $+3.05\sigma$ & 0.3631 \\
+DESI+CMB, $w_0w_a$ & $0.353\pm0.021$ & 0.3190 & $-1.62\sigma$ & 0.4577 \\
+DESI+CMB+Pantheon+, $w_0w_a$ & $0.3114\pm0.0057$ & 0.3144 & $+0.52\sigma$ & 0.3789 \\
+DESI+CMB+Union3, $w_0w_a$ & $0.3275\pm0.0086$ & 0.3162 & $-1.32\sigma$ & 0.4082 \\
+DESI+CMB+DESY5, $w_0w_a$ & $0.3191\pm0.0056$ & 0.3152 & $-0.69\sigma$ & 0.3928 \\
+\bottomrule
+\end{tabular}
+\caption{Predicted $\Omega_m$ against DESI DR2 \cite{desi2025}. Each row uses its own $H_0$ with Planck's $\omega_b$ and 0.06\,eV
+neutrinos.}
+\label{tab:desi}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.84\linewidth]{figs/fig_ratio.pdf}
+\caption{Dark matter over dark energy today, from published fits, against $2/(3\sqrt3)$. Black: Planck 2018 \cite{planck2018vi}. Blue:
+DESI DR2 \cite{desi2025}, converted with Planck's $\omega_b$ and 0.06\,eV neutrinos; error bars carry the published $\Omega_m$ error.}
+\label{fig:ratio}
+\end{figure}
+
+\subsection{How the number was identified}
+
+The measured ratio was known when the identification was made. The candidate was not an arbitrary formula but the
+largest-black-hole limit itself, written in the dark-energy horizon's length. The Nariai mass compared with the dark
+matter inside the other natural radii gives 0.193 (the Nariai radius $1/\sqrt\Lambda$) and 0.569 (the Hubble radius); only $\ell$, the
+length in which the bound is written, gives the bound in its native form, and 1.0035. P3 counts only dark matter (ordinary matter
+came through the flush); the trials were the three radii. The trial at the Nariai radius returns as the ordinary-matter share: the
+ordinary matter inside $\ell$ equals the dark matter inside $r_N$, where $r_N$ enters as the throat radius (Sec.~\ref{sec:flush}). With the ratio measured to $\pm3.4\%$ and about three candidate radii, an
+accidental hit within $1\sigma$ has a probability of 4--9\%; the registered percent-level test removes it.
+
+\subsection{The two results together}
+
+Eliminating $\Lambda$ between \eqref{eq:a0} and \eqref{eq:ratio}, with $8\pi G\rho_\Lambda=\Lambda c^2$ and
+$\rho_\Lambda=(3\sqrt3/2)\rho_{\rm dm}$, gives
+\begin{equation}
+\boxed{\;a_0=c\,\sqrt{\frac{3\sqrt3\,G\rho_{\rm dm}}{\pi}}\;}
+\label{eq:together}
+\end{equation}
+With Planck's dark-matter density, $\rho_{\rm dm}=2.254\times10^{-27}$\,kg\,m$^{-3}$, this gives $a_0=1.4954\times10^{-10}$\,m\,s$^{-2}$,
+the $\Lambda$ value to within the 0.2\% mismatch of the weight identity. If the premise holds, the galaxy acceleration is set by how
+much dark matter there is in the universe today: MOND's scale and cold dark matter's amount become one number.
+
+% ======================================================================= 7 THE FEEDING
+\section{Dark energy as the parent's feeding}
+\label{sec:feeding}
+
+The premise (P2) reads our dark energy as the parent's feeding: the dark-energy density is the rate at which the parent grows. With
+P1, the parent reaching full size today, its mass at any earlier time follows:
+\begin{equation}
+\frac{dM}{dt}\propto\rho_{\rm DE}(t),\qquad
+\boxed{\;\frac{M(t)}{M_N}=\frac{\int_0^{t}\rho_{\rm DE}\,dt'}{\int_0^{t_0}\rho_{\rm DE}\,dt'}\;}
+\label{eq:feed}
+\end{equation}
+The \emph{amount} of dark energy is measured; the premise reads its \emph{history} as the parent's growth. The headline results use
+only today's $\Lambda$; the feeding enters $a_0$ over time (Sec.~\ref{sec:a0time}) and the feeding ahead (Sec.~\ref{sec:fade}).
+
+\textbf{Steady and slowing feeding.} Constant dark energy is steady feeding: the parent's mass grows in proportion to cosmic time,
+$M/M_N=t/t_0$, so it held $0.424\,M_N$ at $z=1$ (Planck 2018 \LCDM). Dark energy that weakens is feeding that slows as the parent nears
+its maximum.
+
+\textbf{The feeding history.} For the history we use our evolving dark-energy law \cite{muralidharan2026}, $w=-1-q/3$ with $q$ the
+deceleration parameter, so that $d\ln\rho_{\rm DE}/d\ln a=q$. With Planck 2018 and DESI DR2 it fits better than \LCDM\
+($\Delta\chi^2=-4.63$, Sec.~\ref{sec:history}). In this history the feeding rose while the expansion decelerated, peaked at $z=0.69$,
+where the acceleration began ($q=0$), and has slowed since: today $q_0=-0.39$, and the dark-energy density falls as $a^{-0.39}$. The
+parent held $0.66\,M_N$ at $z=0.4$ and $0.38\,M_N$ at $z=1$. DESI DR2's evolving fits \cite{desi2025} serve as comparison histories;
+their dark energy peaks later ($z=0.35$--0.44), so more of the parent's mass arrived recently (Table~\ref{tab:feed}).
+
+\textbf{Related work.} Black holes inside our universe that gain mass with the expansion, cosmologically coupled with exponent 3, have
+been proposed as the source of dark energy \cite{croker2019,farrah2023,croker2024}, and new mass arriving at constant density drives
+Hoyle's C-field and matter-creation cosmologies \cite{hoyle1948,prigogine1989,lima2010}. Here the growing hole is the parent, and its
+growth rate is read off the measured dark energy rather than derived from a coupling.

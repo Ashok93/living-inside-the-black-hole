@@ -1,0 +1,25 @@
+=== 1. The pie and the oscillation floors ===
+  Omega_m = (2 + 6 sqrt3)/(29 + 6 sqrt3) = 0.31459;  Omega_ord = 2/(29 + 6 sqrt3) = 0.050771
+  floors: normal ordering sqrt(dm21) + sqrt(dm31) = 0.0588 eV; inverted 0.0992 eV
+
+=== 2. Direct subtraction with the measured omega_c (no Omega_m h^3) ===
+  Planck 2018       : sum m_nu = 93.14 eV x (omega_c/(3 sqrt3) - omega_b) = 0.067 eV (see ordinary_matter_check.py for errors)
+  Planck 2018 + BAO : sum m_nu = 93.14 eV x (omega_c/(3 sqrt3) - omega_b) = 0.051 eV (see ordinary_matter_check.py for errors)
+
+=== 3. Sharp route: h from Omega_m h^3 and the pie's Omega_m; sum m_nu = 93.14 eV (Omega_ord h^2 - omega_b) ===
+  Planck 2018: h = 0.6740 +- 0.0007 (0.10%); Omega_ord h^2 = 0.023066 +- 0.000048 (0.21%)
+     sum m_nu = 0.0648 +- 0.0147 eV (omega_b-Omega_m h^3 correlation range +-0.0095 to +-0.0184); 95%: 0.036-0.094
+     P(sum >= NO floor) = 0.66; P(sum >= IO floor 0.0992) = 0.009; lightest neutrino (NO) = 4.6 meV
+  Planck 2018 + BAO: h = 0.6741 +- 0.0007 (0.10%); Omega_ord h^2 = 0.023069 +- 0.000048 (0.21%)
+     sum m_nu = 0.0604 +- 0.0138 eV (omega_b-Omega_m h^3 correlation range +-0.0086 to +-0.0175); 95%: 0.033-0.087
+     P(sum >= NO floor) = 0.55; P(sum >= IO floor 0.0992) = 0.002; lightest neutrino (NO) = 1.5 meV
+  [OK] Planck: sum m_nu = 0.065 +- 0.015 eV  
+
+=== 4. The flip: lightest neutrino massless -> sum m_nu = floor; predicted omega_b = Omega_ord h^2 - floor/93.14 ===
+  sum m_nu = 0.0588 eV, omega_nu = 0.000631
+  Planck 2018                             : predicted omega_b = 0.02243 +- 0.00005 (0.2%) | measured 0.02237 +- 0.00015 | pull +0.41 sigma
+  Planck 2018 + BAO                       : predicted omega_b = 0.02244 +- 0.00005 (0.2%) | measured 0.02242 +- 0.00014 | pull +0.12 sigma
+  BBN (DESI DR2 prior), with Planck+BAO h : predicted omega_b = 0.02244 +- 0.00005 (0.2%) | measured 0.02218 +- 0.00055 | pull +0.47 sigma
+  [OK] flip with Planck+BAO h: omega_b = 0.02244  
+
+CHECKS: 2/2 OK   [0.00 s]

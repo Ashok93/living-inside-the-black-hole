@@ -1,0 +1,201 @@
+% ======================================================================= 9 CONFRONTATION WITH DATA
+\section{Confrontation with data}
+\label{sec:data}
+
+Table~\ref{tab:tests} lists every test of the theory, with the data used, the result and its class. ``Blind'' means the data were
+not looked at before the prediction was fixed; ``pre-registered'' means the prediction and the pass rule were written down and fixed
+before the test; ``seen'' means the data were known. Summary: of the blind tests, three pass, one is open and none fails; of the
+pre-registered tests, six pass, two fail and one is partial. Rows marked $^\dagger$ were evaluated at a fixed
+$a_0=1.39\times10^{-10}$ (sealed before the blind tests); at the headline 1.493 the predicted speeds rise by at most
+$(1.493/1.39)^{1/4}$, 0.008\,dex.
+
+{\footnotesize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{4.9cm}>{\raggedright\arraybackslash}p{2.6cm}@{}}
+\caption{Tests of the theory.}\label{tab:tests}\\
+\toprule
+test & data & result & class \\
+\midrule
+\endfirsthead
+\toprule
+test & data & result & class \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{4}{@{}l}{\textit{The three results}}\\
+$\Omega_c/\Omega_{\rm DE}=0.3849$ & Planck 2018 \cite{planck2018vi} & $0.3863\pm0.0131$, $-0.10\sigma$ & pass \\
+$\Omega_{\rm ord}/\Omega_c=0.19245$ (Standard Model matter) & Planck 2018 \cite{planck2018vi} & $0.1918\pm0.0028$, $+0.24\sigma$; with BAO $-0.36\sigma$ & pass \\
+cosmic pie $27:6\sqrt3:2$ (from the two ratios and flatness) & Planck 2018 \cite{planck2018vi} & 0.6854/0.2638/0.0508 vs 0.6847/0.2645/0.0507 & follows from the two ratios \\
+$\Omega_m=0.3146$ & DESI DR2 \cite{desi2025} & weight with Planck's $\omega_b$: $w_0w_a$ fits within $1.6\sigma$, \LCDM\ fit $+3.05\sigma$; the pie: $1.9\sigma$, $+3.3\sigma$ & pass (evolving fits) \\
+$a_0=c^2\sqrt\Lambda/2\pi$ & RAR \cite{mcgaugh2016}; SPARC \cite{lelli2016}; Table~\ref{tab:a0spread} & 1.493 within the measured spread 1.0--1.69; 1.0--1.2$\sigma$ above \cite{mcgaugh2016} and SPARC with the $\pm0.24$ systematic (empty-universe value 1.4--1.6$\sigma$ low) & consistent \\
+\multicolumn{4}{@{}l}{\textit{The galaxy law}}\\
+deep slope $1/2$ (one extra direction) & SPARC \cite{lelli2016} & $d=0.968\pm0.018$ & pass, seen \\
+transition shape, one constant$^\dagger$ & SPARC \cite{lelli2016} & $m=0.38\pm0.09$ & pass (fit), seen \\
+shape universal across galaxies$^\dagger$ & SPARC \cite{lelli2016} & no density trend & pass, seen \\
+BTFR slope and scatter from baryons & SPARC \cite{lelli2016,lelli2019} & 3.74--3.82 vs $3.85\pm0.09$; 0.025 vs 0.025\,dex & pass, seen \\
+BTFR normalisation, gas-rich & gas-rich galaxies \cite{mcgaugh2012} & 43.4 vs $47\pm6$ & pass, seen \\
+SPARC amplitude at the headline $a_0$ & SPARC \cite{lelli2016} & calibrated best fits 1.19--1.43; headline 0.3--2.3$\sigma$ high (total error), 1.0$\sigma$ with the $\pm0.24$ systematic & open \\
+12 unseen dwarfs$^\dagger$ & LITTLE THINGS \cite{hunter2012,oh2015} & median $-0.012$\,dex $[-0.090,+0.041]$ & pass, blind \\
+80 unseen galaxies$^\dagger$ & AWES HI rotation curves \cite{haubner2026}; z0MGS \cite{leroy2019} & prediction 8\% high in flat speed, within the 10\% systematic; preferred $a_0$ $0.91\,[0.81,1.22]$ & open, blind \\
+no dependence on environment$^\dagger$ & SPARC \cite{lelli2016}; 2MRS densities \cite{huchra2012} & slope $+0.0001\pm0.0008$\,dex per unit density contrast & pass \\
+\multicolumn{4}{@{}l}{\textit{Equivalence principle and Newtonian systems}}\\
+no external-field downturn$^\dagger$ & SPARC deep regime \cite{lelli2016} & $+0.022$ (rule $\le0.05$) & pass, pre-registered \\
+open-cluster tidal tails symmetric & Gaia DR4 \cite{prusti2016} & tail ratio $1.04\pm0.09$ & pass, blind (weak) \\
+claimed external-field signal & SPARC re-analyses \cite{chae2020} & EFE-like signal reported; contested & open \\
+wide binaries Newtonian (rests on G4) & Gaia DR3 \cite{banik2024,chae2023,hernandez2023} & Newtonian per \cite{banik2024}; disputed: MOND-like deviations reported \cite{chae2023,hernandez2023} & pass per \cite{banik2024}, seen \\
+remote globular clusters & Pal 4 \cite{frank2012}, Pal 14 \cite{jordi2009} & Newtonian (P 0.95, 0.83) & pass, seen \\
+dark-matter-free dwarfs & NGC 1052-DF2, DF4 \cite{vandokkum2018,vandokkum2019} & Newtonian (approximate) & pass, seen \\
+tidal dwarf galaxies & NGC 5291 \cite{lelli2015tdg} & 3/3 Newtonian & pass, seen \\
+Sagittarius II & dispersion, Local Volume Database \cite{pace2025} & $4.0\sigma$ above Newton ($3.0\sigma$ with binaries) & open \\
+gravitational waves, light bending & GW170817 \cite{abbott2017}; Cassini \cite{bertotti2003} & $c_T=c$, $\gamma=1$, $\Phi=\Psi$ & consistent \\
+\multicolumn{4}{@{}l}{\textit{Dwarfs, groups and clusters}}\\
+isolated Local Group dwarfs on the law$^\dagger$ & 13 dwarfs \cite{mcgaughwolf2010,pace2025} & $+0.034$\,dex & pass, pre-registered \\
+dwarf classes on or above the law$^\dagger$ & Local Group \cite{mcgaughwolf2010,pace2025} & isolated $+0.045$, dSph $+0.175$ & pass, pre-registered \\
+zero intrinsic scatter for quiet discs$^\dagger$ & SPARC \cite{lelli2016} & 0.053\,dex (zero excluded) & fail, pre-registered \\
+galaxy groups follow the law$^\dagger$ & 53 + 56 groups \cite{milgrom2018groups,milgrom2019groups} & $M/L_K=0.56$--1.0 & pass, pre-registered \\
+cluster share of the law$^\dagger$ & LoCuSS \cite{okabe2016,martino2014} & 2 of 3 criteria; level fails at the calibrated law & partial, pre-registered \\
+cluster share against temperature$^\dagger$ & CCCP \cite{mahdavi2013} & no trend (trend predicted) & fail, pre-registered \\
+fossil-like clusters fall shortest$^\dagger$ & LoCuSS \cite{smith2010,okabe2016} & $-0.054$ ($\sim1\sigma$) & pass, pre-registered (weak) \\
+Bullet Cluster & lensing, X-ray \cite{clowe2006} & gas Newtonian, lensing on galaxies & pass, seen (weak) \\
+\multicolumn{4}{@{}l}{\textit{Lensing}}\\
+deep-lensing $a_0$ & KiDS-1000 \cite{brouwer2021} & $1.59\,(+0.47/-0.36)\times10^{-10}$ & pass, blind (pilot) \\
+lensing RAR settled vs unsettled$^\dagger$ & KiDS-1000 \cite{brouwer2021} & settled preferred, $\Delta\chi^2=+24.1$ & pass, pre-registered \\
+\multicolumn{4}{@{}l}{\textit{Cosmology and high redshift}}\\
+CMB and BAO & Planck 2018 \cite{planck2018vi}, DESI DR2 \cite{desi2025} & $\Delta\chi^2=-4.63$ vs \LCDM\ (our dark-energy law); $\sigma_8=0.796$ & consistent \\
+$a_0(z)$ rise, feeding parent (nothing fitted) & MUSE-DARK III \cite{ciocan2026} & $a_0(1)/a_0(0)=2.61$ vs 2.59 [2.43--2.76]; $a_0(1.2)/a_0(0.4)=1.818$ vs 1.778 [1.729--1.826] & pass, seen \\
+$a_0(z)$ & RC41 \cite{genzel2020}, CRISTAL \cite{lee2025} & premise $\times2.43$, $\times4.50$, $\times17.2$ against 0.86, 0.54, $\approx1$; disagree with MUSE & data disagree \\
+$a_0(z\approx2)$ & six discs \cite{genzel2017}, Milgrom's limit \cite{milgrom2017} & premise $a_0(2)/a_0(0)=4.90$; about 4 all but excluded & tension, seen \\
+\end{longtable}}
+
+\textbf{Failures and open tensions.} The two failures are pre-registered: zero intrinsic scatter for quiet discs, and the predicted
+temperature trend of the cluster share; the cluster level at the calibrated law is the partial result. Separately, the SPARC amplitude
+offset of about 0.06\,dex at the headline $a_0$ is an open tension, a calibration question at the level of the mass-to-light
+systematic. The 80-galaxy blind test is open: its prediction uses modelled stellar scale lengths, a
+mass-to-light convention and a distance scale, which shift the flat-speed comparison by up to 0.03, 0.02 and 0.02\,dex, together about
+0.04\,dex (10\%) in flat speed (our estimate for this sample; \hyperref[sec:code]{code and data availability}). The 8\% offset lies
+within it.
+
+% ======================================================================= 10 PREDICTIONS
+\section{Predictions}
+\label{sec:predictions}
+
+\begin{keybox}[title={Registered predictions, with dates}]{teal}
+\small
+\begin{enumerate}[leftmargin=1.5em]
+\item (16 December 2026) $\Omega_c/\Omega_{\rm DE}=2/(3\sqrt3)=0.3849$ exactly, at the present epoch. Euclid alone is forecast to
+  measure $\Omega_m$ to 0.3--1.2\% depending on the dark-energy model \cite{blanchard2020}, the ratio to about 0.4--2\%; future DESI
+  releases and CMB-S4 add to this. A value more than $3\sigma$ from 0.3849 in Planck-alone fits, or in DESI+CMB+supernova fits with
+  evolving dark energy (the fits the data prefer), refutes the weight reading. The DESI \LCDM\ fit (Table~\ref{tab:desi}) gives
+  $+3.05\sigma$; DESI itself disfavours a constant $\Lambda$ at 2.8--4.2$\sigma$, and its \LCDM\ BAO fit is in tension with the CMB.
+  $\Omega_{\rm ord}/\Omega_c=(\omega_b+\omega_\nu)/\omega_c=1/(3\sqrt3)=0.19245$ exactly, the neutrinos counted with the ordinary
+  matter; Planck measures it to 1.5\%. A value more than $3\sigma$ from 0.19245 in Planck-alone fits, or in DESI+CMB+supernova fits
+  with evolving dark energy, refutes the flush reading, with $\omega_\nu$ from each fit's $\sum m_\nu$ (0.06\,eV where the fit fixes
+  it). $\sum m_\nu=0.06\pm0.015$\,eV, normal ordering, lightest neutrino nearly massless; with the lightest massless,
+  $\omega_b=0.02244\pm0.00005$ (Sec.~\ref{sec:neutrinos}). Refuted by an established inverted ordering or, with the
+  lightest neutrino massless, by a measured $\omega_b$ more than $3\sigma$ from 0.02244.
+\item (16 December 2026) $\Omega_m=(2+6\sqrt3)/(29+6\sqrt3)=0.3146$ from the cosmic pie: the weight and the flush with flatness. It
+  follows from the two ratios of prediction 1 and is not an independent prediction.
+\item (16 December 2026) $a_0$ is higher in the past, following the parent's own warmth $T_{\rm hole}(M(z))$ \eqref{eq:a0history}.
+  (17 December 2026) \textbf{The blind tests of $a_0$ over time}, registered before any comparison of the ratios below with data.
+  With the parent's mass fixed by its feeding, the dark-energy history \eqref{eq:feed}, and nothing fitted:
+  calibration-free within one survey, $a_0(z=2)/a_0(z=1)=1.88$ and $a_0(z=3)/a_0(z=2)=1.65$ for our dark-energy law (constant
+  $\Lambda$: 1.63 and 1.45; DESI+CMB+supernova fits: 2.22--2.61 and 1.92--2.27). Today's high-redshift surveys disagree among
+  themselves (Sec.~\ref{sec:a0time}).
+\item (17 December 2026) Dark energy must fade from now on. The parent cannot outgrow the largest hole; with Planck's ratio it is at
+  least 97.0\% ($1\sigma$) or 93.6\% ($2\sigma$) grown, so at most 3.1\% or 6.9\% of its past feeding is left \eqref{eq:fade}.
+  Constant dark energy, or the slower fading of our law or of DESI's fits continued unchanged, would overfeed the parent.
+\end{enumerate}
+\end{keybox}
+
+% ======================================================================= 11 DISCUSSION
+\section{Discussion}
+\label{sec:discussion}
+
+\textbf{The premise and its consequences.} The parent is not observed directly; its consequences are numbers with no free
+parameter. One of them, $\Omega_c/\Omega_{\rm DE}=0.3849$, will be measured to 0.4--2\% by Euclid alone \cite{blanchard2020}. The
+radius $\ell$ is part of the premise and is the length in which the largest-hole bound is written; the other natural radii give 0.193
+(Nariai radius), which is the ordinary-matter share, and 0.569 (Hubble radius).
+
+\textbf{Stability and the static clock.} The near-Nariai state is not a stable end state: with quantum effects near-Nariai holes
+evaporate or anti-evaporate \cite{bousso1998}. The premise states that the parent is at full size now, not that this state is eternal.
+A generic parent hole with us inside its horizon has no timelike Killing field, and its only Euclidean period is set by its own
+horizon. The largest hole has a real static region, a geodesic observer at the balance point and a real Euclidean circle
+(Sec.~\ref{sec:hole}), and P4 states that our echo reads the hole's warmth as seen from its static region.
+
+\textbf{The value of $a_0$.} Measured values spread from 1.0 to 1.69 by method, mainly through the stellar mass-to-light convention;
+ours, 1.493, lies within the spread (Table~\ref{tab:a0spread}). With the full
+$\pm0.24$ systematic, the $\sqrt\Lambda$ value is 1.0--1.2$\sigma$ high and the empty-universe $\sqrt{\Lambda/3}$ value 1.4--1.6$\sigma$
+low. With the calibrated SPARC protocol, whose best fits span 1.19--1.43 (a spread over treatments, each with a 12--15\% total error),
+the $\sqrt\Lambda$ value lies 0.3--2.3$\sigma$ high, 4\% above the top of the span, and the empty-universe value 2.4--3.7$\sigma$ low:
+the protocol prefers $\sqrt\Lambda$. The zero-parameter protocol prefers 0.90--1.18. The factor $\sqrt3$ is the sharp local test.
+
+\textbf{$a_0$ at high redshift.} The rise of $a_0$ seen by MUSE-DARK III is the premise's direction: the parent was smaller and
+hotter. Its feeding, the dark energy, fixes how much: with our dark-energy law, $a_0(1)/a_0(0)=2.61$ and $a_0(1.2)/a_0(0.4)=1.818$,
+inside MUSE's 2.59 [2.43--2.76] and 1.778 [1.729--1.826], with nothing fitted. MUSE-DARK III is one study, not yet confirmed
+independently, and RC41 falls where MUSE rises, so the high-redshift surveys must first agree (Sec.~\ref{sec:history}).
+
+\textbf{The feeding ahead.} Because the parent cannot outgrow the largest hole, the premise requires the dark energy to fade from
+now on (Sec.~\ref{sec:fade}). Our law and DESI's fits describe the past and the present; the fading ahead is a prediction.
+
+\textbf{Open questions.} The premise fixes the ratio at the present epoch (P1); why the parent is at full size now is not explained
+here. P5, like P3, is part of the premise; why one throat-full is the amount belongs to the parent's physics. In the galaxy theory the shape constant $m$ is fitted, not derived, and the blur length of the echo's footprint is set to zero.
+How and when the galaxy law switches on under the growing parent is open.
+
+\textbf{Out of scope.} Which particle the dark matter is, how the parent's weight becomes it, how the parent's feeding shows as our
+dark energy and how the flush works belong to the parent's physics, the premise. The amount of the flush is derived from the premise
+(Sec.~\ref{sec:flush}); the dark-energy amount is measured.
+
+% ======================================================================= 12 PREVIOUS WORK
+\section{Relation to previous work}
+\label{sec:previous}
+
+\textbf{The galaxy acceleration and cosmology.} The near-equality $2\pi a_0\approx cH_0\approx c^2(\Lambda/3)^{1/2}$ is Milgrom's
+\cite{milgrom1983,milgrom2020}. Proposals that tie $a_0$ to cosmology include the vacuum seen by an accelerated observer in de Sitter
+space, whose temperature grows as $\sqrt{a^2+a_\Lambda^2}$ \cite{milgrom1999,narnhofer1996,deser1997}; a minimum temperature of an
+emergent de Sitter space \cite{klinkhamer2011}; a regime of quantum gravity set by $\Lambda$ \cite{smolin2017}; emergent gravity with
+$a_0=cH_0/6$ \cite{verlinde2017}; a brane-world picture \cite{milgrom2018}; and superfluid dark matter with MOND behaviour inside
+galaxies \cite{berezhiani2015}. A cut-off length $a_0\sim(\Lambda/3)^{1/2}$ appears in \cite{kanyolo2021}, and $a_0\approx cH_0/2\pi$
+from the cosmological growth of galaxy masses in \cite{novais2025}. Our contribution is not the first link between $a_0$ and
+$\Lambda$ but the exact factor, fixed by the premise: $\sqrt\Lambda$ for the largest hole against $\sqrt{\Lambda/3}$ for an empty
+universe, with the $2\pi$ of one full period.
+
+\textbf{Black-hole cosmology.} The idea that our universe is inside a black hole is old: Pathria and Good noted that the observable
+universe has about its own Schwarzschild radius \cite{pathria1972,good1972}, Stuckey worked it out for a matter-filled interior
+\cite{stuckey1994}, Smolin's cosmological natural selection has universes born in black holes \cite{smolin1992}, Easson and
+Brandenberger studied universe generation from black-hole interiors \cite{easson2001}, Pop{\l}awski's torsion cosmology puts a
+universe behind every horizon \cite{poplawski2010}, Pourhasan, Afshordi and Mann describe our universe as a brane emerging from a
+five-dimensional black hole \cite{pourhasan2014}, and Gazta\~naga relates $\Lambda$ to a black-hole universe's size
+\cite{gaztanaga2022a,gaztanaga2022b}. Cosmologically coupled black holes inside our universe have been proposed as dark energy
+\cite{croker2019,farrah2023,croker2024}. None of these, as far as our search of INSPIRE full texts, arXiv and Crossref found, derives
+$a_0$ or the dark-matter amount from the hole.
+
+\textbf{The largest black hole and the dark-matter amount.} The Nariai solution, its near-horizon ${\rm dS}_2\times S^2$ and its
+normalised temperature are standard \cite{nariai1950,nariai1951,ginsparg1983,bousso1996,eune2013}. The vacuum energy inside $H^{-1}$
+has been compared with a limiting black-hole mass, with dark matter only as seeds \cite{firouzjahi2022}, and a Schwarzschild--de Sitter
+length has been used for halo sizes \cite{kulchoakrungsun2018}. Coincidence models include trackers \cite{zlatev1999}, a parameter-free
+$\Omega_{\rm de}=e/(1+e)$ \cite{chavanis2019}, and asymmetric dark matter for $\Omega_c/\Omega_b$ \cite{nussinov1985,kaplan2009}. We found
+no work giving $2/(3\sqrt3)$ or $1/(3\sqrt3)$, or equating the dark matter inside our horizon with the largest-hole limit.
+
+\textbf{The ordinary-matter amount.} In particle physics, $\Omega_c/\Omega_b$ is related to the baryon asymmetry in asymmetric dark
+matter \cite{nussinov1985,kaplan2009}, predicted from a ratio of gauge-theory coefficients \cite{banerjee2026}, and set to $(N-1):1$
+by $Z_N$ domain walls \cite{bai2026}; anthropic and statistical arguments address it in \cite{freivogel2010,mcdonald2013}. Among
+black-hole universes, Gazta\~naga lists $\Omega_m/\Omega_B$ among the observations the bounce should explain, without a calculation
+\cite{gaztanaga2022b}; Pop{\l}awski's torsion cosmology gives no number for it \cite{poplawski2010}, and in Smolin's cosmological natural
+selection such parameters vary from universe to universe \cite{smolin1992}. Verlinde's emergent gravity applied to the whole universe
+gives $\Omega_D^2=(4/3)\,\Omega_B$ \cite[eq.~(7.51)]{verlinde2017}; with the measured $\Omega_D$ this is $\Omega_B/\Omega_D=3\Omega_D/4=0.198$.
+The flush gives the same form \eqref{eq:oneline} with $2\Omega_\Lambda$ in place of $4/3$, and the pure number 0.19245 (measured
+$0.1918\pm0.0028$). Several unreviewed preprints propose parameter-free values of the ratio from $\pi$, the golden ratio or lattices. We
+found no derivation of $\Omega_b/\Omega_c$ or $(\Omega_b+\Omega_\nu)/\Omega_c=1/(3\sqrt3)$, of $3\sqrt3$, or of the pie
+$27:6\sqrt3:2$. To our knowledge, no other framework derives $a_0$ and all three cosmic shares together without a fitted
+parameter.
+
+\textbf{The galaxy law.} The McGaugh--Lelli--Schombert function \cite{mcgaugh2016} is the $m=1$ case of our law. Interpolating
+functions from quantum statistics were derived by Pazy and Argaman \cite{pazy2012,pazy2013}; the derivation of this form from a
+one-dimensional echo's first return is ours. Gravity on a brane in a bulk with an infinite extra dimension is DGP's \cite{dvali2000};
+earlier brane-world and extra-dimensional readings of galaxy dynamics exist \cite{milgrom2018,kao2006,rahaman2008,gergely2011,kahil2009},
+as does fractional-dimension gravity with MOND-like behaviour \cite{varieschi2020,varieschi2021}. The dark-energy law used for the
+feeding history is ours \cite{muralidharan2026}.
+
+\textbf{Ours, to our knowledge:} the echo theory of the galaxy law; the exact factor of $a_0$ from one full period of the largest
+hole's thermal circle; the dark matter inside our horizon at the largest-hole limit; the ordinary matter as one throat-full of the
+parent's matter; the cosmic pie $27:6\sqrt3:2$; one premise giving all of these.

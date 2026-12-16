@@ -1,0 +1,100 @@
+
+=== 8. Dark-energy consistency (n = 3 + q), the epoch of the weight identity, look-elsewhere estimate ===
+  [OK] 4D imprint w = -n/3; our law w = -1 - q/3  =>  n = 3 + q  n = q + 3
+  our law today: q0 = -0.3928, w0 = -0.8691 (DE paper: q0 = -0.39, w0 = -0.87)  ->  n0 = 3 + q0 = 2.607
+  with LCDM's q0 = 0.315/2 - 0.685 = -0.5275 instead: n0 = 2.473; DESI DR2+CMB+Pantheon+ inversion (parent_feeding_desi_check.py): 2.51
+    z = 0.5: q = -0.104, feeding power n = 3 + q = 2.896
+    z = 1.0: q = +0.138, feeding power n = 3 + q = 3.138
+    z = 2.0: q = +0.376, feeding power n = 3 + q = 3.376
+    z = 5.0: q = +0.488, feeding power n = 3 + q = 3.488
+  [OK] our law's q0 = -0.39 (DE paper)  -0.3928
+  Omega_c/Omega_DE at earlier epochs if it equals 0.3849 today (dark matter ~ a^-3):
+    z = 0.5: constant Lambda 1.299; our dark-energy law 1.170
+    z = 1.0: constant Lambda 3.079; our dark-energy law 2.788
+  [OK] ratio at z = 1 is several times today's  
+  look-elsewhere: measured ratio 0.3863 +- 0.0131 (3.4%, 1 sigma)
+    candidates spread log-uniformly over 1 decade(s): per-candidate p = 0.029; 1 candidate(s): P(at least one within 1 sigma) = 0.029
+    candidates spread log-uniformly over 1 decade(s): per-candidate p = 0.029; 3 candidate(s): P(at least one within 1 sigma) = 0.086
+    candidates spread log-uniformly over 2 decade(s): per-candidate p = 0.015; 1 candidate(s): P(at least one within 1 sigma) = 0.015
+    candidates spread log-uniformly over 2 decade(s): per-candidate p = 0.015; 3 candidate(s): P(at least one within 1 sigma) = 0.044
+  (section time 0.11 s)
+
+=== 7. a0 values of simple cosmological forms (H0 = 67.4, Omega_L = 0.685, Omega_m = 0.315), and z = 1 growth ===
+  c H0 / 2 pi  (Milgrom's coincidence, a_H)                     : a0 = 1.0422e-10 m/s^2   z = 1: x1.79 (prop. H)
+  c^2 sqrt(Lambda/3) / 2 pi  (Milgrom's coincidence, a_Lambda)  : a0 = 8.6257e-11 m/s^2   z = 1: x1.00
+  c H0 / 6  (Verlinde 2016)                                     : a0 = 1.0914e-10 m/s^2   z = 1: x1.79 (prop. H)
+  c^2 sqrt(Lambda) / 2 pi  (this paper, Planck Lambda)          : a0 = 1.4940e-10 m/s^2   z = 1: x1.00 (pure Lambda)
+  g_w / 2 pi  (earlier variant, t = 0.5952)                     : a0 = 1.3926e-10 m/s^2   z = 1: x1.153
+  [OK] c H0/2pi = 1.042e-10 and c H0/6 = 1.091e-10  
+  (section time 0.00 s)
+
+=== 5. The hole family (Lambda = 1): horizons, balance point, clock factor f/2pi = sqrt(Lambda)/kappa_c,BH ===
+     M/M_N   r_hole      r_g  r_cosmo  kappa_c,BH   f/2pi   (lengths in 1/sqrt(Lambda))
+  0.000001   0.0000   0.0100   1.7321    0.577379  1.7320
+  0.100000   0.0668   0.4642   1.6977    0.625836  1.5979
+  0.500000   0.3473   0.7937   1.5321    0.722812  1.3835
+  0.900000   0.7293   0.9655   1.2481    0.858056  1.1654
+  0.990000   0.9172   0.9967   1.0806    0.949249  1.0535
+  0.999000   0.9741   0.9997   1.0257    0.983181  1.0171
+  0.999999   0.9992   1.0000   1.0008    0.999456  1.0005
+  [OK] clock factor: sqrt(3) for an empty universe, 1 for the largest hole; 1.3835 at half mass (feeding_bh_check)  1.7320, 1.3835, 1.0005
+  (section time 0.00 s)
+
+=== 1. Schwarzschild-de Sitter: horizons merge at the Nariai mass ===
+  [OK] double root at r_N = 1/sqrt(Lambda), m_N = 1/(3 sqrt(Lambda))  (Nariai 1950; Ginsparg-Perry 1983)  [{m: 1/(3*sqrt(Lambda)), r: 1/sqrt(Lambda)}]
+  [OK] balance (static-observer) radius r_g = (3m/Lambda)^(1/3)  r_g = 3**(1/3)*m**(1/3)/Lambda**(1/3)
+  [OK] Nariai 2-plane curvature K = -f''/2 = Lambda (dS2 of radius 1/sqrt(Lambda))  
+  [OK] Nariai sphere radius 1/sqrt(Lambda): dS2 x S2, both of radius 1/sqrt(Lambda)  
+  Bousso-Hawking normalised surface gravity kappa_BH = |f'(r_h)|/(2 sqrt(f(r_g))), Lambda = 1:
+    m/m_N = 1 - 0.01: kappa_b = 1.058980, kappa_c = 0.949249  (sqrt(Lambda) = 1)
+    m/m_N = 1 - 0.0001: kappa_b = 1.005484, kappa_c = 0.994597  (sqrt(Lambda) = 1)
+    m/m_N = 1 - 1e-06: kappa_b = 1.000545, kappa_c = 0.999456  (sqrt(Lambda) = 1)
+  [OK] both normalised surface gravities -> sqrt(Lambda) (Bousso-Hawking 1996)  
+  [OK] empty de Sitter: kappa = sqrt(Lambda/3)  (Gibbons-Hawking); ratio to Nariai = sqrt(3)  
+  (section time 0.04 s)
+
+=== 2. The warmth: T = hbar c sqrt(Lambda)/(2 pi k), circle 2pi/(c sqrt(Lambda)), a0 = c^2 sqrt(Lambda)/2pi ===
+  pure Lambda, Planck (H0 67.4, Omega_L 0.685)                  : sqrt(L) = 1.0445e-26 /m, a0 = 1.4940e-10 m/s^2, T = 3.806e-30 K, loop = 63.6 Gyr, f = g_w(var)/a0 = 5.857
+  pure Lambda, Planck 2018 VI (H0 67.36, Omega_L 0.6847)        : sqrt(L) = 1.0436e-26 /m, a0 = 1.4928e-10 m/s^2, T = 3.803e-30 K, loop = 63.6 Gyr, f = g_w(var)/a0 = 5.861
+  earlier variant, dark-energy law (t = 0.5952)                 : sqrt(L) = 9.7359e-27 /m, a0 = 1.3926e-10 m/s^2, T = 3.548e-30 K, loop = 68.2 Gyr, f = g_w(var)/a0 = 6.283
+  empty de Sitter, Milgrom's form sqrt(Lambda/3) (Omega_L 0.685): sqrt(L) = 6.0302e-27 /m, a0 = 8.6257e-11 m/s^2, T = 2.198e-30 K, loop = 110.1 Gyr, f = g_w(var)/a0 = 10.144
+  [OK] a0 (Planck, pure Lambda) = 1.494e-10  1.4940e-10
+  [OK] a0 (earlier variant) = 1.3926e-10  
+  [OK] T_w (earlier variant) = 3.55e-30 K  3.5482e-30 K
+  [OK] empty de Sitter gives f = 2 pi sqrt(3) relative to the hole: ratio sqrt(3)  
+  data: McGaugh+2016 1.20 +- 0.02 (stat) +- 0.24 (sys); SPARC profiled with the earlier variant 1.244 +- 0.056 (formal) +- 0.24 (Upsilon).  Planck value is +24.5% vs 1.20 and +20.1% vs 1.244; earlier variant +16.1% / +11.9%.
+  calibrated SPARC protocol: allowed f range 6.1-7.7 (variant's g_w = 8.7500e-10) -> a0 1.136e-10 - 1.434e-10; 2 pi = 6.283 inside
+  (section time 0.00 s)
+
+=== 3. The weight: M_dm(l) = M_N  <=>  Omega_c/Omega_L = 2/(3 sqrt 3) ===
+  [OK] 2 G M_N/(c^2 l) = 2/(3 sqrt 3)  = 2*sqrt(3)/9
+  [OK] 2 G M_dm(l)/(c^2 l) = Omega_c/Omega_L  = Omega_c/Omega_L
+  the largest-hole bound at M = M_N, in each form: 2GM/(c^2 l) = 2*sqrt(3)/9; 9 G^2 M^2 Lambda / c^4 = 1; 27 G^2 M^2 H_L^2 / c^6 = 1; 27 G^2 M^2 Lambda / c^4 (brief) = 3
+  [OK] Nariai bound: M <= c^2/(3G sqrt Lambda)  <=>  2GM/(c^2 l) <= 2/(3 sqrt3)  <=>  9 G^2 M^2 Lambda/c^4 <= 1  <=>  27 G^2 M^2 H_L^2/c^6 <= 1  
+  [OK] monotone: (2GM/(c^2 l) / (2/(3 sqrt3)))^2 = 9 G^2 M^2 Lambda / c^4 for every M  
+  note: the brief's form 27 G^2 M^2 Lambda / c^4 equals 3 at M_N (factor 3); with H_L = c sqrt(Lambda/3) the 27-form reads 27 G^2 M^2 H_L^2 / c^6 <= 1
+  => Result 2: the dark matter inside l saturates the largest-hole bound today, 2GM_dm(l)/(c^2 l) = Omega_c/Omega_DE = 2/(3 sqrt3)
+  prediction Omega_c/Omega_DE = 0.38490
+    z = 0.0: Omega_c/Omega_L (LCDM, Planck) = 0.3863
+    z = 0.1: Omega_c/Omega_L (LCDM, Planck) = 0.5142
+    z = 0.5: Omega_c/Omega_L (LCDM, Planck) = 1.3038
+    z = 1.0: Omega_c/Omega_L (LCDM, Planck) = 3.0904
+  [OK] the identity holds at one epoch only (ratio ~ a^-3)  
+  (section time 0.01 s)
+
+=== 4. Predicted Omega_m and Omega_c/Omega_b from 0.3849 + flatness + measured omega_b, h (Planck 2018 VI) ===
+  central: Omega_m = 0.3146, Omega_c/Omega_b = 5.351
+  propagated (omega_b, H0 independent Gaussians, n = 200000): Omega_m = 0.3146 +- 0.0006; Omega_c/Omega_b = 5.352 +- 0.098
+  measured (Planck 2018 VI, TT,TE,EE+lowE+lensing): Omega_m = 0.3153 +- 0.0073; omega_c/omega_b = 0.1200/0.02237 = 5.364
+  [OK] predicted Omega_m = 0.3146 (log value)  
+  [OK] predicted Omega_c/Omega_b = 5.35 +- 0.10 (log value)  5.351 +- 0.098
+  (section time 0.02 s)
+
+=== 6. The two results together: a0 from the dark-matter density; the parent in numbers ===
+  [OK] a0 = c^2 sqrt(Lambda)/2pi with Omega_c/Omega_L = 2/(3 sqrt3)  =>  a0 = c sqrt(3 sqrt3 G rho_dm / pi)  
+  Planck 2018 measured Omega_c = 0.2645: rho_dm = 2.2541e-27 kg/m^3 -> a0 = 1.4954e-10 m/s^2
+  [OK] dark-matter route gives the same a0 as the Lambda route within the 0.4% measured mismatch  1.4954e-10 vs 1.4928e-10
+  the parent (Planck 2018): r_N = 1/sqrt(Lambda) = 10.13 Gly, l = 17.54 Gly, M_N = 2.163e+22 Msun, T_N = 3.803e-30 K, circle = 63.6 Gyr
+  (section time 0.00 s)
+
+CHECKS: 24/24 OK   total time 0.18 s

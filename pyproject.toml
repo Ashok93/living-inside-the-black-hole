@@ -1,0 +1,27 @@
+[project]
+name = "living-inside-the-black-hole"
+version = "1.0.0"
+description = "Code and data for the paper 'Living Inside the Black Hole: The Weight, the Warmth and the Flush'"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "sympy==1.14.0",
+    "matplotlib==3.11.2",
+]
+
+[tool.uv]
+# transitive dependencies pinned to the versions the results were produced with
+constraint-dependencies = [
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "fonttools==4.69.1",
+    "kiwisolver==1.5.1",
+    "mpmath==1.3.0",
+    "packaging==25.0",
+    "pillow==13.0.0",
+    "pyparsing==3.3.3",
+    "python-dateutil==2.9.0.post0",
+    "six==1.17.0",
+]

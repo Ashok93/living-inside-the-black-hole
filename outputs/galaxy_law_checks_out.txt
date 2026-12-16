@@ -1,0 +1,59 @@
+
+=== 1. The law from the field equation (bulk diffusion, partially absorbing wall, brane coupling) ===
+  [OK] g = g_N / (1 - E),  E = e^{-qL}/(1 + q lambda)  
+  [OK] with x = q(L + lambda), m = L/(L + lambda):  E = e^{-mx}/(1 + (1 - m)x)  
+  [OK] E(0) = 1, E'(0) = -1 for every m  
+  [OK] E''(0)/2 = (1 + (1-m)^2)/2 = c1  c1(m=0.38) = 0.692
+  [OK] deep limit: nu = 1/x + c1 + O(x)  
+  [OK] m = 1: 1/(1 - e^{-x}) = 1 + 1/(e^x - 1)  (Bose-Einstein occupation)  
+  Robin length over launch height at m = 0.38: lambda/L = (1 - m)/m = 1.63
+  (section time 0.26 s)
+
+=== 2. d extra directions: return probability ~ t^{-d/2} -> renewal -> deep law g ~ g_N^{d/2} ===
+  [OK] d = 1: Laplace transform of t^{-1/2} ~ s^{-1/2}  sqrt(pi)/sqrt(s)
+  general d < 2: integral of e^{-st} t^{-d/2} ~ s^{d/2 - 1}; nu = 1/(1 - E) ~ s^{d/2 - 1} = y^{d/2 - 1}; g = nu g_N ~ g_N^{d/2}
+    d = 0.8: deep slope d ln g / d ln g_N = 0.40; rotation curve V ~ r^+0.10
+    d = 1.0: deep slope d ln g / d ln g_N = 0.50; rotation curve V ~ r^+0.00
+    d = 1.2: deep slope d ln g / d ln g_N = 0.60; rotation curve V ~ r^-0.10
+    d = 1.5: deep slope d ln g / d ln g_N = 0.75; rotation curve V ~ r^-0.25
+  SPARC deep slope 0.484 +- 0.009  ->  d = 0.968 +- 0.018
+  [OK] flat rotation curves (V ~ r^0) iff d = 1  
+  (section time 0.03 s)
+
+=== 3. Newtonian limit: nu - 1 = E/(1 - E) in the Solar System (a0 = 1.3926e-10, m = 0.38) ===
+  Earth (1 AU)      : g_N = 5.932e-03 m/s^2, x =   6526.4, nu - 1 ~ 10^-1081
+  Saturn (9.58 AU)  : g_N = 6.463e-05 m/s^2, x =    681.2, nu - 1 ~ 10^-115
+  Neptune (30.1 AU) : g_N = 6.560e-06 m/s^2, x =    217.0, nu - 1 ~ 10^-38
+  1000 AU           : g_N = 5.932e-09 m/s^2, x =      6.5, nu - 1 ~ 10^-2
+  [OK] Saturn deviation below 1e-100  
+  (section time 0.00 s)
+
+=== 4. Baryonic Tully-Fisher normalisation A = 1/(G a0) (deep limit), M_sun km^-4 s^4 ===
+  our dark-energy law, 1.3926e-10         : A = 54.1
+  Planck Lambda, 1.494e-10                : A = 50.4
+  McGaugh-Lelli-Schombert fit, 1.20e-10   : A = 62.8
+  [OK] A(1.3926e-10) = 54.1  
+  (section time 0.00 s)
+
+=== 5. Milgrom's ratio a0/(c H0), the law in temperatures, and the Hubble drift ===
+  a0/(c H0): this paper, Planck Lambda (Omega_L = 0.685)    = 0.2282
+  a0/(c H0): our dark-energy law (t = 0.5952)               = 0.2127
+  a0/(c H0): classic 1/(2 pi)                               = 0.1592
+  a0/(c H0): empty de Sitter sqrt(Omega_L)/(2 pi)           = 0.1317
+  a0/(c H0): measured 1.20e-10 / (c H0)                     = 0.1833
+  [OK] y = g_N/a0 = hbar s/(k T_N) = 2 pi T_U/T_N  (s = g_N/c)  
+  Hubble drift over the switch threshold today, c H0 / a0 (our law) = 4.70
+  Hubble drift over the switch threshold today, c H0 / a0 (Planck Lambda) = 4.38
+  (section time 0.00 s)
+
+=== 6. Hole-horizon temperature T_hole/T_N for the family table (Bousso-Hawking normalised) ===
+  M/M_N = 1e-06    : T_hole/T_N = 7.5e+05
+  M/M_N = 0.1      : T_hole/T_N = 8.417
+  M/M_N = 0.5      : T_hole/T_N = 2.081
+  M/M_N = 0.9      : T_hole/T_N = 1.232
+  M/M_N = 0.99     : T_hole/T_N = 1.059
+  M/M_N = 0.999    : T_hole/T_N = 1.018
+  M/M_N = 0.999999 : T_hole/T_N = 1.001
+  (section time 0.00 s)
+
+CHECKS: 11/11 OK   total time 0.29 s

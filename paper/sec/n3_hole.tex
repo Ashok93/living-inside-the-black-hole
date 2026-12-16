@@ -1,0 +1,107 @@
+% ======================================================================= 3 THE LARGEST BLACK HOLE
+\section{The largest black hole}
+\label{sec:hole}
+
+\subsection{Schwarzschild--de Sitter and the Nariai limit}
+
+A black hole of mass $M$ in a universe with a cosmological constant is described by the Schwarzschild--de Sitter (Kottler) metric,
+\begin{equation}
+ds^2=-f(r)\,c^2dt^2+\frac{dr^2}{f(r)}+r^2d\Omega_2,\qquad f(r)=1-\frac{2GM}{c^2r}-\frac{\Lambda r^2}{3}.
+\label{eq:sds}
+\end{equation}
+For a small hole $f$ has two positive zeros, the hole's horizon $r_b$ and the cosmological horizon $r_c$. Between them lies a static
+region. Inside it is one special radius, the \emph{balance point}
+\begin{equation}
+r_g=\left(\frac{3GM}{c^2\Lambda}\right)^{1/3},
+\label{eq:rg}
+\end{equation}
+where $f'=0$: the hole's pull and the dark energy's push cancel, and an observer at rest there is in free fall.
+
+As $M$ grows, $r_b$ grows and $r_c$ shrinks. They meet when $f=f'=0$ together, at
+\begin{equation}
+\boxed{\;r_N=\frac{1}{\sqrt\Lambda},\qquad M_N=\frac{c^2}{3G\sqrt\Lambda}\;}
+\label{eq:MN}
+\end{equation}
+No heavier hole fits into a universe with this $\Lambda$: this is the Nariai limit \cite{nariai1950,nariai1951,ginsparg1983}. Near it
+the space between the horizons becomes ${\rm dS}_2\times S^2$, a two-dimensional de Sitter space times a two-sphere, both of radius
+$1/\sqrt\Lambda$; the $(t,r)$ plane has curvature $-\tfrac12f''(r_N)=\Lambda$.
+
+\textbf{The bound in four equivalent forms.} With the dark-energy horizon $\ell=\sqrt{3/\Lambda}$ and the de Sitter rate
+$H_\Lambda=c\sqrt{\Lambda/3}$,
+\begin{equation}
+M\le\frac{c^2}{3G\sqrt\Lambda}\quad\Longleftrightarrow\quad\frac{2GM}{c^2\ell}\le\frac{2}{3\sqrt3}\quad\Longleftrightarrow\quad
+\frac{9G^2M^2\Lambda}{c^4}\le1\quad\Longleftrightarrow\quad\frac{27G^2M^2H_\Lambda^2}{c^6}\le1 .
+\label{eq:bound}
+\end{equation}
+The second form, the compactness of the hole measured in our dark-energy horizon, is the one that will carry the dark matter
+(Sec.~\ref{sec:weight}).
+
+\subsection{The temperature of the largest hole}
+
+A temperature belongs to an observer and a state. In a static spacetime an observer at fixed $r$ measures $T_0/\sqrt{f(r)}$, and where
+$T_0$ is quoted is a convention. A black hole in empty space has a natural choice, the observer at infinity; a universe with $\Lambda$
+has no infinity. Bousso and Hawking used the one observer who is both static and freely falling, the observer at the balance point
+\cite{bousso1996}. The premise fixes the choice physically (P4): our echo reads the hole's warmth as seen from its static region, by
+this observer. A horizon at $r_h$ then has the normalised surface gravity
+\begin{equation}
+\kappa_{\rm BH}(r_h)=\frac{|f'(r_h)|}{2\sqrt{f(r_g)}}.
+\label{eq:kBH}
+\end{equation}
+As $M\to M_N$ both horizons approach the same value, $\kappa_{\rm BH}\to\sqrt\Lambda$ (1.000545 and 0.999456 in units of
+$\sqrt\Lambda$ at $M=(1-10^{-6})M_N$; also found by Eune and Kim \cite{eune2013}). The largest hole is therefore warm at
+\begin{equation}
+\boxed{\;T_N=\frac{\hbar c\sqrt\Lambda}{2\pi k_B}\;}
+\label{eq:TN}
+\end{equation}
+Continued to imaginary time, its static region becomes $S^2\times S^2$ with both radii $1/\sqrt\Lambda$ \cite{ginsparg1983}. Smoothness
+fixes the period of imaginary time, which we write $\beta$; throughout, $\beta$ is this period, a time, and not the inverse temperature
+$1/k_BT$:
+\begin{equation}
+\beta=\frac{\hbar}{k_BT_N}=\frac{2\pi}{c\sqrt\Lambda},
+\label{eq:circle}
+\end{equation}
+a real Euclidean circle seen by a geodesic observer.
+
+\textbf{Empty de Sitter, for comparison.} With $M=0$ the horizon is at $\ell$ and the Gibbons--Hawking temperature is
+$\hbar c\sqrt{\Lambda/3}/2\pi k_B$ \cite{gibbons1977}: each plane of empty de Sitter space has curvature $\Lambda/3$, the Nariai two-plane
+has curvature $\Lambda$, and
+\begin{equation}
+\frac{T_N}{T_{\rm dS}}=\sqrt3 .
+\label{eq:root3}
+\end{equation}
+
+\subsection{The family of holes}
+
+Table~\ref{tab:family} follows the hole toward full size. Below full size the two horizons have different normalised temperatures:
+the hole's own horizon is hotter than $T_N$, and the cosmological horizon is cooler. At full size they coincide. The premise reads the
+hole's own warmth (P4), which matters for the past (Sec.~\ref{sec:history}); today both give $T_N$. Figure~\ref{fig:clock} shows the
+cosmological horizon's ratio $\sqrt\Lambda/\kappa_{\rm BH}$, which runs from $\sqrt3$ for an empty universe to 1 for the largest hole:
+a comparison of two universes today, one empty and one holding the largest hole.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+$M/M_N$ & hole horizon & balance point & cosmological horizon & $T_{\rm hole}/T_N$ & $T_{\rm cosmic}/T_N$ & $\sqrt\Lambda/\kappa_{\rm BH,c}$ \\
+\midrule
+$10^{-6}$ & 0.0000 & 0.0100 & 1.7321 & $7.5\times10^5$ & 0.5774 & 1.7320 \\
+0.1 & 0.0668 & 0.4642 & 1.6977 & 8.417 & 0.6258 & 1.5979 \\
+0.5 & 0.3473 & 0.7937 & 1.5321 & 2.081 & 0.7228 & 1.3835 \\
+0.9 & 0.7293 & 0.9655 & 1.2481 & 1.232 & 0.8581 & 1.1654 \\
+0.99 & 0.9172 & 0.9967 & 1.0806 & 1.059 & 0.9492 & 1.0535 \\
+0.999 & 0.9741 & 0.9997 & 1.0257 & 1.018 & 0.9832 & 1.0171 \\
+$1-10^{-6}$ & 0.9992 & 1.0000 & 1.0008 & 1.001 & 0.9995 & 1.0005 \\
+\bottomrule
+\end{tabular}
+\caption{The Schwarzschild--de Sitter family ($\Lambda=1$; radii in units of $1/\sqrt\Lambda$). Temperatures in the Bousso--Hawking
+normalisation \eqref{eq:kBH}. For small $M$, $T_{\rm hole}/T_N\to3M_N/4M$.}
+\label{tab:family}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.68\linewidth]{figs/fig_clock.pdf}
+\caption{The cosmological horizon's ratio $\sqrt\Lambda/\kappa_{\rm BH}$ against the hole's mass: $\sqrt3$ for an empty universe, 1 for
+the largest hole. The factor $\sqrt3$ between the empty-universe value of $a_0$ and ours is the hole's.}
+\label{fig:clock}
+\end{figure}

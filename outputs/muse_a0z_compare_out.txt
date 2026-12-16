@@ -1,0 +1,7 @@
+a0(z=1.2)/a0(z=0.4):  MUSE 1.78 [1.73-1.83, 95% formal]   ours 1.056   pure Lambda 1.000   H(z) 1.61
+a0(z=1.08)/a0(z=0.62):  MUSE 1.37 [1.35-1.39, 95% formal]   ours 1.025   pure Lambda 1.000   H(z) 1.32
+a0(z=1.44)/a0(z=0.33):  MUSE 2.16 [2.08-2.24, 95% formal]   ours 1.066   pure Lambda 1.000   H(z) 1.92
+(z=0.62,1.08 are where MUSE's quoted lowest/highest quartile values 1.99/2.71 sit on their own fit)
+absolute at z=1: MUSE 2.38 (+0.12/-0.10, 95%);  ours 1.61 (earlier reading), 1.49 (pure Lambda);  Milgrom cH/2pi from 1.2 today: 2.15
+MUSE's own z=0 extrapolation: 1.0 (vs SPARC 1.2, MIGHTEE-HI z<0.08 1.69, ours 1.39-1.49)
+[0.001s]

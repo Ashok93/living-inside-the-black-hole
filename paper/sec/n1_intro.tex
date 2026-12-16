@@ -1,0 +1,141 @@
+% ======================================================================= 1 INTRODUCTION
+\section{Introduction}
+\label{sec:intro}
+
+Three numbers describe what we cannot see.
+
+\textbf{Dark energy.} The expansion of the universe accelerates. In the simplest description the cause is a cosmological constant
+$\Lambda$, and Planck measures $\Omega_\Lambda=0.6847\pm0.0073$ of the critical density \cite{planck2018vi}. DESI's baryon acoustic
+oscillations, combined with the cosmic microwave background (CMB), prefer a dark energy that changes with time, at $3.1\sigma$, and at
+2.8--4.2$\sigma$ when supernovae are added \cite{desi2025}.
+
+\textbf{Dark matter.} The CMB and the growth of structure need a cold, collisionless component: $\omega_c=\Omega_ch^2=0.1200\pm0.0012$,
+about 5.4 times the baryons \cite{planck2018vi}.
+
+\textbf{The galaxy acceleration.} Rotation curves and velocity dispersions of galaxies follow one relation between the observed
+acceleration $g_{\rm obs}$ and the Newtonian acceleration of the visible matter $\gN$, the radial acceleration relation (RAR)
+\cite{mcgaugh2016,lelli2017}. Above about $10^{-10}$\,m\,s$^{-2}$ the two agree. Below it $g_{\rm obs}\to\sqrt{a_0\gN}$, rotation curves
+are flat, and the baryonic mass grows as the fourth power of the flat speed. Milgrom introduced the scale $a_0$ in 1983
+\cite{milgrom1983}; McGaugh, Lelli and Schombert measure $a_0=(1.20\pm0.02\pm0.24)\times10^{-10}$\,m\,s$^{-2}$, the second error
+systematic \cite{mcgaugh2016}.
+
+Two coincidences tie these numbers together:
+\begin{itemize}
+\item \textbf{The galaxy acceleration knows the cosmos.} Milgrom's relation $2\pi a_0\approx cH_0\approx c^2(\Lambda/3)^{1/2}$
+  \cite{milgrom1983,milgrom2020} holds to tens of per cent, although $a_0$ is measured inside galaxies.
+\item \textbf{Dark matter and dark energy are comparable now.} Their ratio is about 0.39 today, although dark matter thins as
+  $a^{-3}$ and dark energy hardly changes \cite{zlatev1999}.
+\end{itemize}
+
+\textbf{What we derive.} From one premise, with no fitted parameter, we derive:
+\begin{itemize}
+\item the galaxy acceleration with its exact factor, $a_0=c^2\sqrt\Lambda/2\pi=1.493\times10^{-10}$\,m\,s$^{-2}$, where the $2\pi$ comes
+  from setting the galaxy's Unruh rate against the parent's full Euclidean period;
+\item the exact value of the dark-matter-to-dark-energy ratio at the present epoch (P1), $\Omega_c/\Omega_{\rm DE}=2/(3\sqrt3)$;
+\item the ordinary-matter share: our ordinary matter is one throat-full of the weight (P5), so
+  $\Omega_{\rm ord}/\Omega_c=(r_N/\ell)^3=1/(3\sqrt3)$, and with the weight and flat space the whole cosmic pie,
+  $\Omega_{\rm DE}:\Omega_c:\Omega_{\rm ord}=27:6\sqrt3:2$; with the measured baryons, the neutrino masses then sum to about
+  0.06\,eV, in normal ordering.
+\end{itemize}
+To our knowledge, no other framework derives $a_0$ and all three cosmic shares together without a fitted parameter.
+The first rests on a theory of the galaxy law that we state and derive here in full: an echo along one extra direction. It gives the RAR
+function, its Newtonian and deep limits, the baryonic Tully--Fisher relation with slope 4 and normalisation set by $\Lambda$, flat
+rotation curves from exactly one extra direction, the strong equivalence principle, and a standard CMB.
+The same premise gives $a_0$ over time. The parent's feeding is our dark energy, so the dark-energy history fixes how much smaller,
+and hotter, the parent was in the past. With nothing fitted, $a_0(z{=}1)/a_0(0)=2.61$; MUSE-DARK III measures 2.59 [2.43--2.76] on its
+own scale \cite{ciocan2026}.
+
+\subsection{The idea in one paragraph}
+
+A universe with dark energy cannot hold a black hole of arbitrarily large mass. Above the Nariai mass $M_N=c^2/(3G\sqrt\Lambda)$ the
+hole's horizon and the cosmological horizon would cross, and no static region would remain. Suppose our universe lives inside the
+largest hole such a universe can hold, and that this hole has reached its full size now. Then two of its properties are numbers we can
+measure. Its \emph{temperature}, defined where its pull and the dark energy's push balance, is $\hbar c\sqrt\Lambda/2\pi k_B$; read
+through the galaxy law's clock, which sets the galaxy's Unruh rate against one full period of the parent's thermal circle, it gives
+$a_0=c^2\sqrt\Lambda/2\pi$. Its \emph{mass}
+is the dark matter: the dark matter inside our horizon sits exactly at the largest-black-hole limit, which written in the dark-energy
+horizon's length $\ell=\sqrt{3/\Lambda}$ is $2GM/(c^2\ell)\le2/(3\sqrt3)$. Saturating it fixes $\Omega_c/\Omega_{\rm DE}=0.3849$;
+Planck measures $0.3863\pm0.0131$. Its \emph{feeding} shows as our dark energy: the dark-energy density is the rate at which the
+parent grows. Summed over time, the feeding gives the parent's mass at every epoch, and its warmth then gives $a_0$ in the past.
+Its \emph{flush} gave birth to us, and our ordinary matter is one throat-full of its weight: its horizon, of radius
+$r_N=\ell/\sqrt3$, filled at the weight's density. The ordinary matter is then $(r_N/\ell)^3=1/(3\sqrt3)$ of the dark matter.
+
+\subsection{What this paper is}
+
+We take P1--P5 as assumptions and derive their consequences; the dark-energy density is taken from observation.
+Section~\ref{sec:premise} states the premise, Sec.~\ref{sec:hole} the geometry of the largest hole, and Sec.~\ref{sec:law} the galaxy
+theory. Sections~\ref{sec:warmth}--\ref{sec:flush} derive the warmth, the weight, the feeding and the flush; Sec.~\ref{sec:history} follows
+cosmic history; Sec.~\ref{sec:data} confronts the theory with data; Secs.~\ref{sec:predictions}--\ref{sec:previous} give predictions,
+a discussion and the relation to previous work. Appendix~\ref{app:derivations} lists every derivation step with its label.
+
+% ======================================================================= 2 THE PREMISE
+\section{The premise}
+\label{sec:premise}
+
+\begin{keybox}[title={The premise}]{orange}
+\small
+\begin{enumerate}[label=P\arabic*,leftmargin=2em]
+\item Our universe lives inside the largest black hole a universe with dark energy can hold (the Nariai hole), and that hole is at
+  full size now.
+\item Its feeding shows as our dark energy: the dark-energy density is the parent's feeding rate.
+\item Its weight is our dark matter, and that weight fills our dark-energy horizon, the ball of radius $\ell=\sqrt{3/\Lambda}$.
+  Ordinary matter is ours and is not part of the parent's weight.
+\item Its temperature, the warmth of its own horizon as seen from its static region (by the observer at the balance point, who is at
+  rest and in free fall), sets the galaxy acceleration $a_0$. Below full size that warmth is higher: a smaller hole is hotter.
+\item Our ordinary matter is one throat-full of the weight: the throat of the largest hole, its horizon of radius $r_N=\ell/\sqrt3$,
+  filled at the weight's density.
+\end{enumerate}
+\end{keybox}
+
+Five remarks fix the reading.
+\begin{itemize}
+\item \textbf{The flush.} The parent swallows matter and flushes it out inside, which we see as our Big Bang; the ordinary matter of
+  our universe is what came through this flush. The dark matter is not flushed matter: it is the parent's own weight (P3). How much
+  came through follows from P5 and the geometry of the largest hole (Sec.~\ref{sec:flush}); how the flush works belongs to the
+  parent's physics.
+\item \textbf{``Full size now''} refers to the present epoch. The parent is dynamic: it was smaller before, and its feeding, our dark
+  energy, may change with time, as DESI suggests.
+\item \textbf{The feeding.} Constant dark energy is steady feeding; dark energy that weakens is feeding that slows as the parent nears
+  its maximum. Summed over time the feeding gives the parent's mass, $M(t)\propto\int_0^t\rho_{\rm DE}\,dt'$, normalised by P1 to
+  $M(t_0)=M_N$ (Sec.~\ref{sec:feeding}).
+\item \textbf{The radius $\ell$} is the radius of a pure-$\Lambda$ universe, our dark-energy horizon, and the length in which the
+  largest-black-hole bound is naturally written: $2GM/c^2\le2\ell/3\sqrt3$ (Sec.~\ref{sec:hole}).
+\item \textbf{Nesting.} If we live inside a black hole, black holes inside our universe may hold universes of their own. We mention
+  this and do not develop it.
+\end{itemize}
+
+Figure~\ref{fig:premise} shows how the premise and the galaxy theory combine into the results.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[>={Stealth[length=2.4mm]},
+  box/.style={draw, rounded corners=3pt, align=center, font=\small, inner sep=4pt, text width=3.05cm},
+  prem/.style={box, fill=orange!8, draw=orange!70!black, text width=12.4cm},
+  res/.style={box, fill=blue!6, draw=blue!60!black},
+  inp/.style={box, fill=green!6, draw=green!50!black},
+  thy/.style={box, fill=violet!6, draw=violet!60!black}]
+\node[prem] (P) at (0,0) {\textbf{Premise.} We live inside the largest black hole a universe with dark energy can hold (Nariai), at full
+  size now; our ordinary matter is one throat-full of its weight.};
+\node[box, fill=orange!4] (I) at (-5.7,-1.85) {\textbf{feeding}\\ our dark energy: its density is the feeding rate};
+\node[box, fill=orange!4] (W) at (-1.9,-1.85) {\textbf{weight}\\ the largest-hole limit inside $\ell=\sqrt{3/\Lambda}$};
+\node[box, fill=orange!4] (F) at (1.9,-1.85) {\textbf{flush}\\ one throat-full of the weight, throat radius $r_N=\ell/\sqrt3$};
+\node[box, fill=orange!4] (T) at (5.7,-1.85) {\textbf{warmth}\\ $T_N=\hbar c\sqrt\Lambda/2\pi k_B$, circle $2\pi/c\sqrt\Lambda$};
+\foreach \n in {I,W,F,T} \draw[->] (P) -- (\n);
+\node[inp] (L) at (-5.7,-3.95) {\textbf{measured}\\ $\Lambda$ (Planck, DESI)};
+\node[res] (R2) at (-1.9,-3.95) {\textbf{the weight}\\ $\Omega_c/\Omega_{\rm DE}=2/(3\sqrt3)$\\ $=0.3849$};
+\node[res] (R3) at (1.9,-3.95) {\textbf{the flush}\\ $\Omega_{\rm ord}/\Omega_c=(r_N/\ell)^3$\\ $=1/(3\sqrt3)=0.1925$};
+\node[thy] (E) at (5.7,-3.95) {\textbf{galaxy theory}: the echo's clock reads one full period};
+\draw[->] (I) -- (L); \draw[->] (W) -- (R2); \draw[->] (F) -- (R3); \draw[->] (T) -- (E);
+\draw[->, dashed] (L.east) -- (R2.west);
+\node[res, text width=4.2cm] (PIE) at (0,-6.0) {\textbf{the cosmic pie} (flat space)\\
+  $\Omega_{\rm DE}:\Omega_c:\Omega_{\rm ord}=27:6\sqrt3:2$};
+\draw[->] (R2) -- (PIE); \draw[->] (R3) -- (PIE);
+\node[res] (R1) at (5.7,-6.0) {\textbf{the warmth}\\ $a_0=c^2\sqrt\Lambda/2\pi$\\ $=1.49\times10^{-10}$ m\,s$^{-2}$};
+\draw[->] (E) -- (R1);
+\node[thy] (S) at (5.7,-7.9) {\textbf{galaxy theory}: the law $\nu(y)$, one extra direction};
+\draw[->, dashed] (S) -- (R1);
+\end{tikzpicture}
+\caption{From the premise to the results. Solid arrows: what the premise says. Dashed arrows: where measured inputs and the galaxy
+theory enter. The dark-energy amount $\Lambda$ is measured and enters only quantities with units; no result contains a fitted number.}
+\label{fig:premise}
+\end{figure}

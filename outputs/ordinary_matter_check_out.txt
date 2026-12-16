@@ -1,0 +1,69 @@
+=== 1. The flush and the pie (closed forms) ===
+  Omega_ord/Omega_c = (r_N/ell)^3 = 1/(3 sqrt3) = 0.19245   (Omega_c/Omega_ord = 3 sqrt3 = 5.1962)
+  pie DE : DM : ord = 27 : 6 sqrt3 : 2 = 0.6854 / 0.2638 / 0.0508;  Omega_m = 0.31459
+  [OK] pie shares: DM/DE = 2/(3 sqrt3), ord/DM = 1/(3 sqrt3), sum 1  
+  omega_b-omega_c correlation (Planck 2018 chains, CosmoMC covmat): rho = -0.526
+
+=== 2. Omega_ord/Omega_c against Planck (predicted 0.19245) ===
+  omega_nu = 0.06 eV / 93.14 eV = 0.000644
+  Planck 2018        baryons alone       : 0.1864 +- 0.0027 (with rho; 1.5%) pull +2.20 sigma  | uncorrelated +- 0.0022, pull +2.69 sigma
+  Planck 2018        SM matter (b + nu)  : 0.1918 +- 0.0028 (with rho; 1.5%) pull +0.24 sigma  | uncorrelated +- 0.0023, pull +0.29 sigma
+  Planck 2018 + BAO  baryons alone       : 0.1879 +- 0.0023 (with rho; 1.2%) pull +2.00 sigma  | uncorrelated +- 0.0019, pull +2.47 sigma
+  Planck 2018 + BAO  SM matter (b + nu)  : 0.1933 +- 0.0023 (with rho; 1.2%) pull -0.36 sigma  | uncorrelated +- 0.0019, pull -0.44 sigma
+  [OK] Planck, SM matter within 0.5 sigma of 1/(3 sqrt3)  +0.24
+  neutrino-mass dependence (the Planck base fits fix sum m_nu = 0.06 eV; omega_b, omega_c kept):
+    sum m_nu = 0.06 eV, Planck 2018       : 0.1918 +- 0.0028, pull +0.24 sigma
+    sum m_nu = 0.06 eV, Planck 2018 + BAO : 0.1933 +- 0.0023, pull -0.36 sigma
+    sum m_nu = 0.10 eV, Planck 2018       : 0.1954 +- 0.0028, pull -1.03 sigma
+    sum m_nu = 0.10 eV, Planck 2018 + BAO : 0.1969 +- 0.0023, pull -1.89 sigma
+
+=== 3. Neutrino-mass sum at which the ratio is met exactly: omega_nu = omega_c/(3 sqrt3) - omega_b ===
+  Planck 2018       : sum m_nu = 0.067 +- 0.031 eV (with rho)  | uncorrelated +- 0.026 eV
+  Planck 2018 + BAO : sum m_nu = 0.051 +- 0.026 eV (with rho)  | uncorrelated +- 0.021 eV
+  oscillation minimum (NuFIT 5.0): normal ordering 0.0588 eV, inverted 0.0992 eV
+  DESI DR2 + CMB (95%): sum m_nu < 0.064 eV (LCDM), < 0.16 eV (w0wa)
+
+=== 4. The pie against Planck 2018 (Omega_i = omega_i/h^2; Omega_ord = (omega_b + omega_nu)/h^2) ===
+  Planck 2018       : DE 0.6847 +- 0.0073 (pie 0.6854, pull +0.10); DM 0.2645 (pie 0.2638); ord 0.0507 (pie 0.0508); Omega_m 0.3153 +- 0.0073 (pie 0.3146, pull -0.10)
+  Planck 2018 + BAO : DE 0.6889 +- 0.0056 (pie 0.6854, pull -0.62); DM 0.2607 (pie 0.2638); ord 0.0504 (pie 0.0508); Omega_m 0.3111 +- 0.0056 (pie 0.3146, pull +0.62)
+  Omega_m from the weight with Planck's omega_b and h (the earlier route): 0.31455; from the pie alone: 0.31459
+  [OK] both routes give Omega_m = 0.3146  
+  pie Omega_m = 0.3146 against DESI DR2 fits:
+    DESI+CMB, LCDM             0.3027 +- 0.0036: pull +3.30 sigma
+    DESI+CMB, w0wa             0.3530 +- 0.0210: pull -1.83 sigma
+    DESI+CMB+Pantheon+, w0wa   0.3114 +- 0.0057: pull +0.56 sigma
+    DESI+CMB+Union3, w0wa      0.3275 +- 0.0086: pull -1.50 sigma
+    DESI+CMB+DESY5, w0wa       0.3191 +- 0.0056: pull -0.81 sigma
+  flatness: Planck 2018 + BAO, Omega_K = 0.001 +- 0.002
+
+=== 5. Masses inside ell and r_N (Planck 2018), and the one-line form ===
+  dark matter inside ell / M_N = 1.0035 (the weight identity)
+  all matter inside ell / M_N = 1.1960;  predicted (1 + 1/(3 sqrt3)) x 1.0035 = 1.1967
+  Planck 2018       : ordinary inside ell / dark matter inside r_N = 0.9965
+  Planck 2018 + BAO : ordinary inside ell / dark matter inside r_N = 1.0043
+  Omega_c^2 / (2 Omega_ord Omega_Lambda) = 1.0070  (pie: 1 exactly)
+  [OK] all matter inside ell: 1.196 measured  1.1960
+
+=== 6. Look-elsewhere (same method as the weight: log-uniform candidates over 1 or 2 decades, P(at least one within 1 sigma)) ===
+  target baryons alone : 0.1864 +- 0.0027 (1.5%)
+  target SM matter     : 0.1918 +- 0.0028 (1.5%)
+  (a) counts considered when the share was identified (one target: SM matter):
+     candidate 0.1925  throat-full (r_N/ell)^3
+     candidate 0.2383  throat-full subtracted from the weight 1/(3 sqrt3 - 1)
+     candidate 0.1181  throat-full inside a static throat, radius r_N/sqrt(1 + 2/(3 sqrt3)): (R_t/ell)^3
+     3 candidates x 1 target(s) = 3 trials, 1 decade(s): P(at least one within 1 sigma) = 0.037
+     3 candidates x 1 target(s) = 3 trials, 2 decade(s): P(at least one within 1 sigma) = 0.019
+  (b) wider set a sceptic may count (two targets: baryons alone, SM matter):
+     candidate 0.5774  power 1: r_N/ell
+     candidate 0.3333  power 2: (r_N/ell)^2 (also the throat area over the ell-sphere area)
+     candidate 0.1925  power 3: (r_N/ell)^3
+     candidate 0.3849  weight's compactness 2GM_N/(c^2 ell)
+     candidate 0.5000  dark energy's density over the hole's mean density inside r_N, rho_L/(2 rho_L)
+     candidate 0.6667  area count: both Nariai horizons over the de Sitter horizon, 2 (r_N/ell)^2
+     6 candidates x 2 target(s) = 12 trials, 1 decade(s): P(at least one within 1 sigma) = 0.142
+     6 candidates x 2 target(s) = 12 trials, 2 decade(s): P(at least one within 1 sigma) = 0.074
+
+=== 7. Verlinde 2016, eq. (7.51): Omega_D^2 = (4/3) Omega_B, with the measured Omega_D (Planck 2018) ===
+  Omega_D = 0.2645: Omega_B/Omega_D = 3 Omega_D/4 = 0.1984;  the flush: 1/(3 sqrt3) = 0.19245; measured (SM matter) 0.1918 +- 0.0028
+
+CHECKS: 4/4 OK   [0.00 s]

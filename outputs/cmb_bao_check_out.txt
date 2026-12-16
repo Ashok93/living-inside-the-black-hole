@@ -1,0 +1,9 @@
+camb 2.0.5 | threads 1
+[our dark-energy law] H0 66.86  Omega_m 0.3156  chi2 1023.75 (cache 1023.74)  sigma8 0.7958  S8 0.8162
+   parts: {'highl': 586.28, 'lowTT': 22.44, 'lowEE': 396.72, 'cal': 0.13, 'lens': 8.87, 'bao': 9.3, 'sn': 0.0}
+[LCDM] H0 68.49  Omega_m 0.2998  chi2 1028.38 (cache 1028.37)  sigma8 0.8053  S8 0.8050
+   parts: {'highl': 588.17, 'lowTT': 22.21, 'lowEE': 396.95, 'cal': 0.02, 'lens': 9.42, 'bao': 11.62, 'sn': 0.0}
+
+Delta chi2 (our law - LCDM) = -4.63
+[OK] re-evaluated chi2 match the cached fits to < 0.05
+done in 7.5 s

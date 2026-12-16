@@ -1,0 +1,129 @@
+\documentclass[11pt,a4paper]{article}
+% Draft, not peer reviewed. Build: /opt/homebrew/bin/tectonic --chatter minimal main.tex
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,graphicx,xcolor,booktabs,longtable,array,enumitem,tabularx}
+\usepackage[skins,breakable]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!60!black,
+  bookmarksnumbered=true,hypertexnames=false]{hyperref}
+\providecommand{\noopsort}[1]{}
+\numberwithin{equation}{section}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+\setlist{itemsep=0.15em,topsep=0.3em}
+
+% step labels (Appendix A)
+\definecolor{cprem}{HTML}{C2410C}\definecolor{cpost}{HTML}{7C3AED}\definecolor{cder}{HTML}{1D4ED8}\definecolor{cmeas}{HTML}{047857}
+\newcommand{\PREM}{\textsf{\footnotesize\color{cprem}[PREMISE]}}
+\newcommand{\POST}{\textsf{\footnotesize\color{cpost}[POSTULATE]}}
+\newcommand{\DER}{\textsf{\footnotesize\color{cder}[DERIVED]}}
+\newcommand{\MEAS}{\textsf{\footnotesize\color{cmeas}[MEASURED]}}
+\definecolor{cfit}{HTML}{B45309}\definecolor{cmod}{HTML}{475569}
+\newcommand{\FIT}{\textsf{\footnotesize\color{cfit}[FITTED]}}
+\newcommand{\MOD}{\textsf{\footnotesize\color{cmod}[MODEL]}}
+\newcommand{\LCDM}{\ensuremath{\Lambda\mathrm{CDM}}}
+\newcommand{\gN}{\ensuremath{g_{\rm N}}}
+\newcommand{\eqlab}[2]{\begin{gathered}#1\\[-0.15em]\text{#2}\end{gathered}}
+\newtcolorbox{keybox}[2][]{enhanced,breakable,colback=#2!4!white,colframe=#2!60!black,boxrule=0.7pt,arc=2pt,
+  left=6pt,right=6pt,top=4pt,bottom=4pt,fonttitle=\bfseries\small,#1}
+
+\title{\vspace{-2.1cm}\textbf{Living Inside the Black Hole:\\ The Weight, the Warmth and the Flush}\\[0.25em]
+\large Dark energy, dark matter, ordinary matter and the galaxy acceleration from one premise}
+\author{Ashok Muralidharan\\ \small Independent researcher\thanks{This work was carried out with AI assistance using
+Claude Opus 5.5 (Anthropic): derivations, numerical analysis, figures and text were produced in collaboration with the AI and
+checked against the computed results.}}
+\date{\small Draft, 17 December 2026 --- not peer reviewed}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\vspace{-1.3em}
+% ======================================================================= PAGE 1
+\begin{keybox}[title={The premise}]{orange}
+\small Our universe lives inside the \emph{largest black hole a universe with dark energy can hold} --- the Nariai, maximal
+Schwarzschild--de Sitter hole --- and that hole is at full size now. Its \textbf{weight} is our dark matter, filling our
+dark-energy horizon $\ell=\sqrt{3/\Lambda}$; its \textbf{feeding} shows as our dark energy, whose density is the parent's feeding rate;
+its \textbf{temperature}, the warmth of its own horizon, sets the galaxy acceleration $a_0$, today and over time. Its \textbf{flush}
+gave birth to us: our ordinary matter is one throat-full of its weight.
+\end{keybox}
+\vspace{-0.4em}
+\begin{keybox}[title={The results (no fitted parameter)}]{blue}
+\small The weight and the flush, with flat space, fix all three cosmic shares; the warmth fixes the galaxy acceleration:
+\[\boxed{\;\Omega_{\rm DE}:\Omega_c:\Omega_{\rm ord}=27:6\sqrt3:2=0.6854:0.2638:0.0508\;}\qquad
+\boxed{\;a_0=\frac{c^2\sqrt\Lambda}{2\pi}\;}\]
+\vspace{-0.6em}
+\begin{minipage}[t]{0.32\linewidth}\raggedright
+\textbf{The warmth.} The largest hole is warm at $T_N=\hbar c\sqrt\Lambda/2\pi k_B$. The galaxy's echo sets its Unruh rate
+against one full thermal period: $\sqrt3$ above the empty universe's $a_0$.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}\raggedright
+\textbf{The weight.} The dark matter inside our horizon sits exactly at the largest-black-hole limit:
+$\Omega_c/\Omega_{\rm DE}=2GM_{\rm dm}(\ell)/c^2\ell=2/(3\sqrt3)=0.3849$, now (P1).
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}\raggedright
+\textbf{The flush.} Our ordinary matter is one throat-full of the weight (P5), its horizon $r_N=\ell/\sqrt3$ at the weight's
+density: $\Omega_{\rm ord}/\Omega_c=(r_N/\ell)^3=1/(3\sqrt3)=0.19245$.
+\end{minipage}
+\end{keybox}
+\vspace{-0.6em}
+{\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{4.0cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+quantity & this paper & measured \\
+\midrule
+$a_0$ [$10^{-10}$\,m\,s$^{-2}$] & 1.493 (Planck 2018 $\Lambda$) &
+  1.0--1.69 by method: $1.20\pm0.02\pm0.24$ \cite{mcgaugh2016}; MIGHTEE-HI $1.69\pm0.13$ \cite{varasteanu2025} \\
+$\Omega_c/\Omega_{\rm DE}$ & 0.3849 & Planck 2018 $0.3863\pm0.0131$ ($-0.10\sigma$) \cite{planck2018vi}; +BAO $+0.66\sigma$;
+  DESI DR2 $w_0w_a$ $-1.62$ to $+0.52\sigma$, \LCDM\ $+3.05\sigma$ \cite{desi2025} \\
+$\Omega_{\rm ord}/\Omega_c$ & 0.19245 & Planck (baryons + $\nu$) $0.1918\pm0.0028$ ($+0.24\sigma$); +BAO $-0.36\sigma$ \\
+$\Omega_m$ (pie, flat) & 0.3146 & $0.3153\pm0.0073$ (Planck 2018) \\
+$a_0(z)$ & $a_0(1)/a_0(0)=2.61$; $a_0(1.2)/a_0(0.4)=1.818$, nothing fitted & MUSE-DARK III, own
+  scale: 2.59 [2.43--2.76]; 1.778 [1.729--1.826] \cite{ciocan2026}. RC41 falls: the high-$z$ data disagree \\
+\bottomrule
+\end{tabularx}}
+\vspace{-0.5em}
+\begin{keybox}[title={Registered predictions}]{teal}
+\small (16 December 2026) $\Omega_c/\Omega_{\rm DE}=2/(3\sqrt3)=0.3849$ exactly. Refuted by a value $>3\sigma$ from 0.3849 in
+Planck-alone fits or in DESI+CMB+supernova fits with evolving dark energy. $\Omega_{\rm ord}/\Omega_c=1/(3\sqrt3)=0.19245$ exactly
+(baryons + neutrinos, $\omega_\nu$ from each fit's $\sum m_\nu$), refuted in the same way. $\sum m_\nu=0.06\pm0.015$\,eV, normal
+ordering, lightest neutrino nearly massless; with the lightest massless, $\omega_b=0.02244\pm0.00005$. Refuted by an established
+inverted ordering or, with the lightest neutrino massless, by a measured $\omega_b$ more than $3\sigma$ from 0.02244. $a_0$ is higher
+in the past. (17 December 2026) \textbf{The blind tests}, nothing fitted, calibration-free within one
+survey: $a_0(2)/a_0(1)=1.88$, $a_0(3)/a_0(2)=1.65$ (our dark-energy law; constant
+$\Lambda$: 1.63, 1.45). \textbf{Dark energy must fade:} Planck's ratio leaves at most 3\% of the parent's feeding ($1\sigma$).
+\end{keybox}
+\vspace{-0.7em}
+{\small
+\textbf{Borrowed:} the Schwarzschild--de Sitter geometry and its normalised temperature \cite{nariai1950,ginsparg1983,bousso1996}; the
+bridge's pinch-off and the Misner--Sharp mass \cite{kruskal1960,fuller1962,misner1964}; Milgrom's link between $a_0$ and
+$\Lambda$ \cite{milgrom1983,milgrom2020}. \textbf{Ours:} the echo theory of the galaxy law; the exact factor of $a_0$ from one full
+thermal period; the dark matter as the largest hole's limit inside $\ell$; the ordinary matter as one throat-full. \textbf{Inputs:} today's $\Lambda$ (Planck 2018) for quantities with units;
+flat space for the shares; the dark-energy history for $a_0(z)$. \textbf{Fitted:} $m$, used by no result.}
+
+\newpage
+\setcounter{page}{2}
+\tableofcontents
+\newpage
+
+\input{sec/n1_intro}
+\input{sec/n3_hole}
+\input{sec/n4_law}
+\input{sec/n5_results}
+\input{sec/n6_flush}
+\input{sec/n8_history}
+\input{sec/n9_data}
+\appendix
+\input{sec/nA_appendix}
+
+\section*{Code and data availability}
+\phantomsection\label{sec:code}
+\addcontentsline{toc}{section}{Code and data availability}
+All computations are in \url{https://github.com/Ashok93/living-inside-the-black-hole}, with a uv environment and run steps in its README.
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

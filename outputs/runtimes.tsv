@@ -1,0 +1,13 @@
+script	returncode	wall_s
+nariai_checks.py	0	1.33
+headline_numbers.py	0	0.02
+galaxy_law_checks.py	0	0.47
+btfr_headline.py	0	1.90
+weight_vs_desi.py	0	0.05
+flush_bookkeeping_check.py	0	0.28
+ordinary_matter_check.py	0	0.02
+neutrinos_from_flush.py	0	0.02
+parent_feeding_time_check.py	0	0.91
+parent_asymptotic_check.py	0	0.31
+muse_a0z_compare.py	0	0.05
+make_figures.py	0	1.86

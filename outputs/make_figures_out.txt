@@ -1,0 +1,16 @@
+fig_ratio: Omega_c/Omega_DE from each published fit (error propagated from Omega_m only):
+   Planck 2018 (TT,TE,EE+lowE+lensing)       : 0.3863 +- 0.0131   pull of 0.3849: -0.10 sigma
+   Planck 2018 + BAO                         : 0.3784 +- 0.0099   pull of 0.3849: +0.66 sigma
+   DESI DR2 + CMB, $\Lambda$CDM              : 0.3631 +- 0.0070   pull of 0.3849: +3.10 sigma
+   DESI DR2 + CMB, $w_0w_a$                  : 0.4577 +- 0.0473   pull of 0.3849: -1.54 sigma
+   DESI DR2 + CMB + Pantheon+, $w_0w_a$      : 0.3789 +- 0.0114   pull of 0.3849: +0.53 sigma
+   DESI DR2 + CMB + Union3, $w_0w_a$         : 0.4082 +- 0.0180   pull of 0.3849: -1.29 sigma
+   DESI DR2 + CMB + DESY5, $w_0w_a$          : 0.3928 +- 0.0115   pull of 0.3849: -0.69 sigma
+   [fig_ratio 0.40 s]
+fig_rar: known cases nu(1e-6)*sqrt(1e-6) = 1.0007 (deep limit 1), nu(1e6) = 1.000000 (Newton 1)
+   2693 SPARC points; median residual -0.061 dex (SPARC amplitude offset at the headline a0)   [fig_rar 0.16 s]
+fig_clock: known cases sqrt(Lambda)/kappa_c = 1.7320 (empty, sqrt3 = 1.7321), 1.3835 (half, 1.3835), 1.0005 (largest, 1)
+   [fig_clock 0.09 s]
+fig_a0history: feeding parent, our law a0(1)/a0(0) = 2.606, a0(2)/a0(0) = 4.901; MUSE band on its own scale (each corner divided by its own a0(0))
+   [fig_a0history 0.58 s]
+total time 1.22 s

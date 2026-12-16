@@ -1,0 +1,87 @@
+a0 = 1.4928e-10 m/s^2 (original runs used 1.3926e-10)
+
+===== btfr_predict.py (rc 0) =====
+Table 1: 175; mass models: 175; Lelli 2019 entries: 153
+
+Predicted BTFR (log Mb = s log Vf + I; orthogonal TLS; Lelli-2019 galaxies with a predicted flat part):
+  m1           : N 114: s = 3.818, I = 1.918, logM(100 km/s) = 9.554 (deep 9.733), sigma_perp = 0.022 | gas-dom N 35: s = 4.009, I = 1.577, logM(100) = 9.594, sigma_perp = 0.025
+  m038         : N 117: s = 3.786, I = 1.952, logM(100 km/s) = 9.523 (deep 9.733), sigma_perp = 0.023 | gas-dom N 37: s = 3.998, I = 1.573, logM(100) = 9.569, sigma_perp = 0.024
+  m1_H70       : N 114: s = 3.815, I = 1.935, logM(100 km/s) = 9.565 (deep 9.733), sigma_perp = 0.022 | gas-dom N 35: s = 4.008, I = 1.590, logM(100) = 9.606, sigma_perp = 0.025
+  m1_H73       : N 114: s = 3.819, I = 1.913, logM(100 km/s) = 9.550 (deep 9.733), sigma_perp = 0.022 | gas-dom N 35: s = 4.009, I = 1.572, logM(100) = 9.590, sigma_perp = 0.025
+  m1_Dcons     : N 114: s = 3.790, I = 1.944, logM(100 km/s) = 9.524 (deep 9.733), sigma_perp = 0.022 | gas-dom N 35: s = 3.913, I = 1.720, logM(100) = 9.545, sigma_perp = 0.028
+  m038_Dcons   : N 117: s = 3.763, I = 1.968, logM(100 km/s) = 9.493 (deep 9.733), sigma_perp = 0.024 | gas-dom N 37: s = 3.914, I = 1.692, logM(100) = 9.520, sigma_perp = 0.027
+  m1_H73_Dcons : N 114: s = 3.819, I = 1.913, logM(100 km/s) = 9.550 (deep 9.733), sigma_perp = 0.022 | gas-dom N 35: s = 4.009, I = 1.572, logM(100) = 9.590, sigma_perp = 0.025
+  m1_Yup       : N 119: s = 3.705, I = 2.092, logM(100 km/s) = 9.503 (deep 9.733), sigma_perp = 0.024 | gas-dom N 39: s = 3.968, I = 1.626, logM(100) = 9.562, sigma_perp = 0.021
+  m1_Ydn       : N 111: s = 3.950, I = 1.699, logM(100 km/s) = 9.599 (deep 9.733), sigma_perp = 0.020 | gas-dom N 34: s = 4.053, I = 1.511, logM(100) = 9.617, sigma_perp = 0.026
+  m1_Yb05      : N 114: s = 3.856, I = 1.846, logM(100 km/s) = 9.558 (deep 9.733), sigma_perp = 0.021 | gas-dom N 35: s = 4.009, I = 1.577, logM(100) = 9.594, sigma_perp = 0.025
+
+  median y_out over the flat points (m = 1): all 0.096; gas-dom 0.029; star-dom 0.146
+  galaxies with a predicted flat part (m = 1): 124 of 175
+Done.
+
+
+===== btfr_compare.py (rc 0) =====
+matched galaxies (Lelli 2019 Vf > 0, observed flat part by the Lelli 2016b algorithm): 123; gas-dominated 46
+  sanity: my observed-algorithm Vf / Lelli 2019 Vf: median 1.0000; within 1 %: 1.00; within 3 %: 1.00
+
+=== per-galaxy residuals log10(V_obs,flat / V_pred,flat)  (definition B: same points)
+  m = 1 (PRIMARY)                              all             N 123: median -0.0353 [-0.0391, -0.0260], mean -0.0307, rms 0.0594
+  m = 1 (PRIMARY)                              gas-dominated   N  46: median -0.0381 [-0.0498, -0.0240], mean -0.0375, rms 0.0723
+  m = 1 (PRIMARY)                              star-dominated  N  77: median -0.0298 [-0.0386, -0.0227], mean -0.0267, rms 0.0498
+  m = 0.38 (UNDER CONDITION m fitted)          all             N 123: median -0.0431 [-0.0518, -0.0362], mean -0.0403, rms 0.0591
+  m = 0.38 (UNDER CONDITION m fitted)          gas-dominated   N  46: median -0.0455 [-0.0554, -0.0291], mean -0.0439, rms 0.0721
+  m = 0.38 (UNDER CONDITION m fitted)          star-dominated  N  77: median -0.0418 [-0.0509, -0.0390], mean -0.0381, rms 0.0497
+  m = 1, consistent distances (flow x 73/67.4) all             N 123: median -0.0426 [-0.0460, -0.0361], mean -0.0400, rms 0.0600
+  m = 1, consistent distances (flow x 73/67.4) gas-dominated   N  46: median -0.0452 [-0.0573, -0.0367], mean -0.0488, rms 0.0747
+  m = 1, consistent distances (flow x 73/67.4) star-dominated  N  77: median -0.0386 [-0.0455, -0.0298], mean -0.0348, rms 0.0484
+  m = 1, pressure support (c85: sigma 10, r_d R_HI/2) all             N 123: median -0.0284 [-0.0360, -0.0222], mean -0.0266, rms 0.0582
+  m = 1, pressure support (c85: sigma 10, r_d R_HI/2) gas-dominated   N  46: median -0.0266 [-0.0348, -0.0162], mean -0.0292, rms 0.0701
+  m = 1, pressure support (c85: sigma 10, r_d R_HI/2) star-dominated  N  77: median -0.0284 [-0.0375, -0.0197], mean -0.0250, rms 0.0496
+
+=== definition A (Lelli 2019 Vf against the predicted-curve flat part), where both exist
+  m = 1: N 106: median -0.0359; gas-dominated N 33: median -0.0457
+  m = 0.38: N 106: median -0.0460; gas-dominated N 33: median -0.0516
+  variant m1_H70       : N 106: median -0.0332; gas-dominated median -0.0426
+  variant m1_H73       : N 106: median -0.0368; gas-dominated median -0.0468
+  variant m1_H73_Dcons : N 106: median -0.0368; gas-dominated median -0.0468
+  variant m1_Yup       : N 110: median -0.0553; gas-dominated median -0.0521
+  variant m1_Ydn       : N 105: median -0.0168; gas-dominated median -0.0437
+  variant m1_Yb05      : N 106: median -0.0350; gas-dominated median -0.0457
+  variant m1_Dcons     : N 106: median -0.0461; gas-dominated median -0.0484
+
+=== trends of the m = 1 residual (definition B)
+  Spearman vs y_out       : rho = +0.133 (p = 0.141)
+  Spearman vs gas fraction: rho = -0.132 (p = 0.147)
+  Spearman vs inclination : rho = +0.128 (p = 0.159)
+  Spearman vs log Mb      : rho = -0.044 (p = 0.628)
+  distance method f_D = 1: N  66, median -0.0281
+  distance method f_D = 2: N  27, median -0.0228
+  distance method f_D = 3: N   3, median -0.0426
+  distance method f_D = 4: N  25, median -0.0455
+  distance method f_D = 5: N   2, median -0.0125
+  y_out in [0, 0.03): N  23, median residual -0.0528
+  y_out in [0.03, 0.1): N  59, median residual -0.0353
+  y_out in [0.1, 0.3): N  18, median residual -0.0337
+  y_out in [0.3, 10): N  23, median residual -0.0228
+
+=== scatter
+  all          : residual rms 0.0594 dex; median error (V and Mb/4 in quadrature) 0.0544; ML intrinsic scatter 0.0245 dex
+  gas-dominated: residual rms 0.0723 dex; median error (V and Mb/4 in quadrature) 0.0695; ML intrinsic scatter 0.0366 dex
+
+=== BTFR fits
+  all           N 123: observed (ML orth.) s = 3.846, I = 1.994, sigma_perp = 0.025, logM(100) = 9.686  [Lelli 2019: 3.85 +- 0.09, 1.99 +- 0.18, 0.026; logM(100) = 9.690]
+                       predicted m = 1 (TLS):    s = 3.741, I = 2.113, sigma_perp = 0.025, logM(100) = 9.594
+                       predicted m = 0.38 (TLS): s = 3.704, I = 2.156, sigma_perp = 0.027, logM(100) = 9.563
+                       slope-4 normalisation A (median Mb/V^4): observed 49.1, predicted m = 1 35.7, deep 1/(G a0) 54.1
+  gas-dominated N  46: observed (ML orth.) s = 4.402, I = 1.012, sigma_perp = 0.031, logM(100) = 9.815
+                       predicted m = 1 (TLS):    s = 4.077, I = 1.503, sigma_perp = 0.028, logM(100) = 9.657
+                       predicted m = 0.38 (TLS): s = 4.074, I = 1.483, sigma_perp = 0.027, logM(100) = 9.631
+                       slope-4 normalisation A (median Mb/V^4): observed 61.0, predicted m = 1 43.4, deep 1/(G a0) 54.1  [McGaugh 2012 gas-rich: 47 +- 6]
+
+=== the a0 that zeroes the median residual (m = 1, definition B), and its 2pi equivalent
+  all           : a0 = 1.0302e-10 (ratio 0.690); 2pi equivalent = 2pi x 1.449
+  gas-dominated : a0 = 1.0057e-10 (ratio 0.674); 2pi equivalent = 2pi x 1.484
+  star-dominated: a0 = 1.0425e-10 (ratio 0.698); 2pi equivalent = 2pi x 1.432
+Done.
+
+done in 1.9 s

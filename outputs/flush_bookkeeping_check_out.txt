@@ -1,0 +1,22 @@
+=== 1. Misner-Sharp mass of evenly spread matter in FRW, k = +1, 0, -1: m = (R/2G)(1 - grad R . grad R) ===
+  k= 1  m - (4pi/3) rho R^3 = 0
+  [OK] k = +1: Misner-Sharp mass = (4 pi/3) rho R^3 exactly  
+  k= 0  m - (4pi/3) rho R^3 = 0
+  [OK] k = +0: Misner-Sharp mass = (4 pi/3) rho R^3 exactly  
+  k=-1  m - (4pi/3) rho R^3 = 0
+  [OK] k = -1: Misner-Sharp mass = (4 pi/3) rho R^3 exactly  
+
+=== 2. One throat-full of the weight (Lambda = 1): r_N = 1, ell = sqrt3, M_N = 1/3 ===
+  throat-full / M_N = sqrt(3)/9 0.19245008972987526
+  [OK] throat-full = M_N (r_N/ell)^3 = M_N/(3 sqrt3)  0.19245
+
+=== 3. The pie, Omega_m, the one-line form and the balance density ===
+  pie DE : DM : ordinary = 27 : 6*sqrt(3) : 2  =  0.6854 / 0.2638 / 0.0508
+  [OK] pie = 27 : 6 sqrt3 : 2  
+  Omega_m = (2 + 6 sqrt3)/(29 + 6 sqrt3) = 0.31459
+  [OK] Omega_m = (2 + 6 sqrt3)/(29 + 6 sqrt3)  
+  [OK] one-line form Omega_c^2 = 2 Omega_ord Omega_Lambda  
+  balance density / rho_Lambda = 2;  largest hole's mean density inside r_N / rho_Lambda = 2
+  [OK] balance density = 2 rho_Lambda = mean density of the largest hole inside r_N  
+
+CHECKS: 8/8 OK   [0.12 s]

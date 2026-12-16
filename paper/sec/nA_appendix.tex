@@ -1,0 +1,129 @@
+% ======================================================================= APPENDIX A
+\section{Derivations}
+\label{app:derivations}
+
+Every step carries one label: \PREM\ (the premise, P1--P5), \POST\ (a postulate of the galaxy theory, G1--G4), \DER\ (follows from earlier steps), \MEAS\ (a measured number), \FIT\ (a parameter fitted to data) or \MOD\ (a model step
+or a model output). Units are SI; in the geometric steps $G=c=1$, so that a mass $M$ stands for the length $GM/c^2$.
+
+\subsection{Inputs}
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.0cm}@{}}
+\toprule
+quantity & value & source \\
+\midrule
+$G$, $c$, $\hbar$, $k_B$ & CODATA & \MEAS \\
+$H_0$ & 67.36\,km\,s$^{-1}$\,Mpc$^{-1}$ (used throughout) & \MEAS\ \cite{planck2018vi} \\
+$\Omega_\Lambda$ & $0.6847\pm0.0073$ (used throughout) & \MEAS\ \cite{planck2018vi} \\
+$\omega_c$, $\omega_b$, $\omega_\nu$ & $0.1200\pm0.0012$, $0.02237\pm0.00015$, 0.000645 & \MEAS\ \cite{planck2018vi} \\
+$\omega_c$, $\omega_b$ (Planck+BAO); correlation & $0.11933\pm0.00091$, $0.02242\pm0.00014$; $\rho(\omega_b,\omega_c)=-0.53$ & \MEAS\ \cite{planck2018vi,lewis2002} \\
+$\Omega_m$, $H_0$ (DESI DR2) & Table 5 of \cite{desi2025} & \MEAS \\
+dark-energy history $\rho_{\rm DE}(a)$ (for $a_0(z)$) & our law, $w=-1-q/3$; DESI DR2 $w_0w_a$ fits for comparison & \MEAS\ (history) \cite{muralidharan2026,desi2025} \\
+$a_0$ & $1.20\pm0.02\pm0.24$ & \MEAS\ \cite{mcgaugh2016} \\
+$a_0$, our SPARC fit & $1.244\pm0.056\pm0.24$ ($m=0.315$) & \FIT\ \cite{lelli2016} \\
+shape constant & $m=0.38\pm0.09$ & \FIT\ \cite{lelli2016} \\
+\bottomrule
+\end{tabularx}
+\caption{Inputs. $\Lambda=3\Omega_\Lambda H_0^2/c^2$.}
+\label{tab:inputs}
+\end{table}
+
+\subsection{The premise and the postulates}
+
+\begin{align}
+&\text{P1: the parent is a Schwarzschild--de Sitter hole of mass } M_N(\Lambda)\text{ now;} && \PREM \label{eq:P1}\\
+&\text{P2: its feeding rate is our dark-energy density: } dM/dt\propto\rho_{\rm DE}; && \PREM \label{eq:P2}\\
+&\text{P3: } M_{\rm dm}(<\ell)=M_N,\ \ell=\sqrt{3/\Lambda}\text{; ordinary matter is not counted;} && \PREM \label{eq:P3}\\
+&\text{P4: the echo's bath is the parent's horizon warmth, seen from its static region;} && \PREM \label{eq:P4}\\
+&\qquad\text{the parent was smaller before: } M(z)<M_N\ \text{for}\ z>0; && \notag\\
+&\text{P5: ordinary matter}=\text{one throat-full of the weight (radius }r_N\text{, the weight's density);} && \PREM \label{eq:P5}\\
+&\text{G1: one large extra direction (and a compact circle);} && \POST \label{eq:G1}\\
+&\text{G2: } D\partial_z^2u=su,\ \ \lambda\partial_zu|_0=u(0)-g,\ \ g=\gN+u(L); && \POST \label{eq:G2}\\
+&\text{G3: } s=\gN/c\ \text{(Unruh, free fall)};\ \tau_0=(L+\lambda)^2/D=\text{full Euclidean period; steady} && \POST \label{eq:G3}\\
+&\text{G4: cold collisionless dark matter exists and is arranged by the echo.} && \POST \label{eq:G4}
+\end{align}
+
+\subsection{The largest black hole}
+
+\begin{align}
+&f=1-\frac{2M}{r}-\frac{\Lambda r^2}{3}\quad\text{(Kottler solution of Einstein's equations with }\Lambda\text{)} && \DER \label{eq:A-f}\\
+&f=f'=0:\quad r_N=\frac1{\sqrt\Lambda},\ \ M_N=\frac{1}{3\sqrt\Lambda} && \DER \label{eq:A-MN}\\
+&f'(r_g)=0:\quad r_g=(3M/\Lambda)^{1/3} && \DER \label{eq:A-rg}\\
+&-\tfrac12f''(r_N)\big|_{M_N}=\Lambda:\quad {\rm dS}_2\times S^2,\ \text{radii }1/\sqrt\Lambda && \DER \label{eq:A-KN}\\
+&\kappa_{\rm BH}=\frac{|f'(r_h)|}{2\sqrt{f(r_g)}}\to\sqrt\Lambda\quad(M\to M_N) && \PREM\ \text{(P4, \cite{bousso1996})} \label{eq:A-kBH}\\
+&T_N=\frac{\hbar c\sqrt\Lambda}{2\pi k_B},\qquad \beta=\frac{2\pi}{c\sqrt\Lambda} && \DER \label{eq:A-TN}\\
+&T_{\rm dS}=\frac{\hbar c\sqrt{\Lambda/3}}{2\pi k_B},\qquad T_N/T_{\rm dS}=\sqrt3 && \DER\ \text{(\cite{gibbons1977})} \label{eq:A-root3}\\
+&M\le M_N\iff\frac{2GM}{c^2\ell}\le\frac{2}{3\sqrt3}\iff\frac{9G^2M^2\Lambda}{c^4}\le1 && \DER \label{eq:A-bound}\\
+&\frac{T_{\rm hole}(M)}{T_N}=\frac{f'(r_b)}{2\sqrt{f(r_g)}\sqrt\Lambda}\ \to\ \frac{3M_N}{4M}\ (M\ll M_N),\ \to1\ (M\to M_N) && \DER \label{eq:A-Thole}
+\end{align}
+
+\subsection{The galaxy law}
+
+\begin{align}
+&u=Ae^{-\alpha z},\quad \alpha=\sqrt{s/D};\qquad A=\frac{g}{1+\alpha\lambda} && \DER\ \text{\eqref{eq:G2}} \label{eq:A-u}\\
+&g=\frac{\gN}{1-E},\qquad E=\frac{e^{-\alpha L}}{1+\alpha\lambda}=\frac{e^{-mx}}{1+(1-m)x},\ \ x=\alpha(L+\lambda),\ m=\frac{L}{L+\lambda} && \DER \label{eq:A-law}\\
+&x^2=s\tau_0=\gN/a_0,\qquad a_0\equiv c/\tau_0 && \DER\ \text{\eqref{eq:G3}} \label{eq:A-y}\\
+&\nu-1\simeq\frac{e^{-m\sqrt y}}{(1-m)\sqrt y}\quad(y\gg1) && \DER \label{eq:A-newton}\\
+&E(0)=1,\ E'(0)=-1:\quad \nu=\frac{1}{\sqrt y}+\tfrac12[1+(1-m)^2]+O(\sqrt y) && \DER \label{eq:A-deep}\\
+&V^4=GM_ba_0 && \DER \label{eq:A-btfr}\\
+&1-E\propto s^{1-d/2}\ (d<2):\quad g\propto\gN^{\,d/2},\ \ V\propto r^{(1-d)/2} && \DER\ \text{(recurrence \cite{polya1921})} \label{eq:A-dim}\\
+&m=1:\quad\nu=\frac{1}{1-e^{-\sqrt y}}=1+f_{\rm BE}(\sqrt y),\quad y=\frac{\hbar s}{k_BT}=2\pi\frac{T_U}{T} && \DER\ \text{(identity)} \label{eq:A-mls}\\
+&s=|\gN-\langle\gN\rangle_{\rm sys}|/c=|g_{\rm N,int}+(\mathbf x\cdot\nabla)\mathbf g_{\rm host}|/c && \DER\ \text{\eqref{eq:G3}} \label{eq:A-sep}\\
+&\text{Hubble flow: no conserved generator, no KMS state, echo off} && \DER\ \text{(\cite{haag1967})} \label{eq:A-off}
+\end{align}
+
+\subsection{The warmth}
+
+\begin{align}
+&\tau_0=\hbar/k_BT_N=2\pi/(c\sqrt\Lambda)\quad\text{(\eqref{eq:P4}, \eqref{eq:G3}, \eqref{eq:A-TN})} && \PREM,\ \POST \label{eq:A-tau}\\
+&a_0=c/\tau_0=c^2\sqrt\Lambda/2\pi && \DER \label{eq:A-a0}\\
+&a_0/(cH_0)=\sqrt{3\Omega_\Lambda}/2\pi && \DER\ \text{with }\Lambda=3\Omega_\Lambda H_0^2/c^2 \label{eq:A-milgrom}\\
+&a_0=1.493\times10^{-10}\,{\rm m\,s^{-2}}\ \ (\text{Planck 2018 }\Lambda) && \DER,\ \MEAS \label{eq:A-a0num}
+\end{align}
+
+\subsection{The weight}
+
+\begin{align}
+&\frac{2GM_N}{c^2\ell}=\frac{2}{3\sqrt\Lambda}\sqrt{\frac\Lambda3}=\frac{2}{3\sqrt3} && \DER\ \text{\eqref{eq:A-MN}} \label{eq:A-compN}\\
+&\frac{2GM_{\rm dm}(<\ell)}{c^2\ell}=\frac{\Omega_cH_0^2\ell^2}{c^2}=\frac{\Omega_c}{\Omega_\Lambda} && \DER \label{eq:A-compdm}\\
+&\frac{\Omega_c}{\Omega_{\rm DE}}=\frac{2}{3\sqrt3}=0.38490 && \DER\ \text{under}\ \PREM\ \text{\eqref{eq:P3}} \label{eq:A-ratio}\\
+&\frac{\Omega_c}{\Omega_\Lambda}(a)\propto a^{-3}\ \text{(constant }\Lambda\text{): holds at one epoch, now} && \DER;\ \PREM\ \text{\eqref{eq:P1}} \label{eq:A-epoch}\\
+&\Omega_m=\frac{r+\Omega_b+\Omega_\nu}{1+r}=0.3146,\quad r=\frac{2}{3\sqrt3} && \DER\ \text{with}\ \MEAS \label{eq:A-Omm}\\
+&a_0=c\sqrt{3\sqrt3\,G\rho_{\rm dm}/\pi} && \DER\ \text{\eqref{eq:A-a0}},\text{\eqref{eq:A-ratio}} \label{eq:A-together}
+\end{align}
+
+\subsection{The feeding}
+
+\begin{align}
+&\frac{M(t)}{M_N}=\frac{\int_0^t\rho_{\rm DE}\,dt'}{\int_0^{t_0}\rho_{\rm DE}\,dt'} && \DER\ \text{under}\ \PREM\ \text{\eqref{eq:P1}, \eqref{eq:P2}} \label{eq:A-feed}\\
+&\rho_{\rm DE}=\text{const}:\quad M/M_N=t/t_0;\ \ 0.424\ \text{at}\ z=1 && \DER \label{eq:A-steady}\\
+&w=-1-q/3\ \text{(our law \cite{muralidharan2026})}:\quad d\ln\rho_{\rm DE}/d\ln a=q && \MEAS\ \text{(history)} \label{eq:A-ourlaw}\\
+&\text{feeding peaks at } q=0\ (z=0.69);\quad M(z{=}1)=0.381\,M_N && \DER \label{eq:A-ourM}
+\end{align}
+
+\subsection{The flush}
+
+\begin{align}
+&\text{throat radius}=\text{horizon radius: } r_N=1/\sqrt\Lambda=\ell/\sqrt3 && \DER\ \text{(standard \cite{kruskal1960,fuller1962})} \label{eq:A-throat}\\
+&m_{\rm MS}(R)=\tfrac{4\pi}{3}\rho R^3\quad\text{(uniform Friedmann matter, }k=0,\pm1) && \DER\ \text{(standard \cite{misner1964})} \label{eq:A-MS}\\
+&\frac{\Omega_{\rm ord}}{\Omega_c}=\frac{\rho\,r_N^3}{\rho\,\ell^3}=\frac{1}{3\sqrt3}=0.19245 && \DER;\ \PREM\ \text{\eqref{eq:P5}} \label{eq:A-flush}\\
+&\Omega_{\rm DE}:\Omega_c:\Omega_{\rm ord}=27:6\sqrt3:2,\ \ \Omega_m=\frac{2+6\sqrt3}{29+6\sqrt3}=0.3146 && \DER\ \text{(flat)} \label{eq:A-pie}\\
+&\Omega_c^2=2\,\Omega_{\rm ord}\,\Omega_\Lambda;\ \ 2\rho_\Lambda=M_N\big/\tfrac{4\pi}{3}r_N^3\ \text{(balance density)} && \DER \label{eq:A-oneline}\\
+&(\omega_b+\omega_\nu)/\omega_c=0.1918\pm0.0028;\ \ 0.1933\pm0.0023\ \text{(+BAO)} && \MEAS\ \text{\cite{planck2018vi}} \label{eq:A-ordmeas}\\
+&\textstyle\sum m_\nu=93.14\,{\rm eV}\,(\Omega_{\rm ord}h^2-\omega_b),\ \ \Omega_{\rm ord}=2/(29+6\sqrt3) && \DER\ \text{\eqref{eq:A-pie}} \label{eq:A-numass}\\
+&\Omega_mh^3=0.09633\pm0.00030;\ \ \Delta m^2_{21},\ \Delta m^2_{31}\ \text{(NuFIT 5.0)} && \MEAS\ \text{\cite{planck2018vi,esteban2020}} \label{eq:A-nuin}\\
+&h=0.6740:\ \textstyle\sum m_\nu=0.065\pm0.015\,{\rm eV};\ \text{+BAO: }0.060\pm0.014 && \DER \label{eq:A-nu}\\
+&\text{lightest massless: }\textstyle\sum m_\nu=0.0588\,{\rm eV}\ \Rightarrow\ \omega_b=0.02244\pm0.00005 && \DER \label{eq:A-flip}
+\end{align}
+
+\subsection{\texorpdfstring{$a_0$}{a0} over time}
+
+\begin{align}
+&\frac{a_0(z)}{a_0(0)}=\frac{T_{\rm hole}(M(z))}{T_N},\quad M(z)\ \text{from}\ \eqref{eq:A-feed} && \DER\ \text{under}\ \PREM\ \text{\eqref{eq:P4}} \label{eq:A-a0z}\\
+&\frac{a_0(1)}{a_0(0)}=2.61,\ \ \frac{a_0(1.2)}{a_0(0.4)}=1.818\quad\text{(our law)} && \DER \label{eq:A-ours}\\
+&\text{MUSE-DARK III: } 2.59\ [2.43\text{--}2.76],\ \ 1.778\ [1.729\text{--}1.826] && \MEAS\ \text{\cite{ciocan2026}} \label{eq:A-muse}\\
+&\frac{a_0(2)}{a_0(1)}=1.88,\ \ \frac{a_0(3)}{a_0(2)}=1.65\quad\text{(constant }\Lambda\text{: 1.63, 1.45)} && \DER \label{eq:A-pred}\\
+&M(\infty)=M_N:\quad \Omega_c/\Omega_{\rm DE}=0.3849\,m_0,\ \ m_0=M(t_0)/M_N && \DER\ \text{under}\ \PREM \label{eq:A-m0}\\
+&\text{Planck}:\ m_0\ge0.970\ (1\sigma),\ 0.936\ (2\sigma):\ \text{dark energy fades} && \DER,\ \MEAS \label{eq:A-fade}
+\end{align}

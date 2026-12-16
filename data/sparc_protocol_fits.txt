@@ -1,0 +1,29 @@
+# Best fits of a0 with the calibrated SPARC protocol (Lelli et al. 2016: per-galaxy nuisances for mass-to-light ratio,
+# distance and inclination; chi^2 with an error floor of 0.075), from an earlier analysis; not regenerated in this package.
+# Columns: sample, distances (published, or Hubble-flow distances rescaled to H0 = 67.4, 70 or 73), shape constant m,
+# number of galaxies, best-fit a0 [m/s^2], f (a clock factor, not used here), and the error budget in ln a0 (stat parts: formal/jackknife/
+# mass-to-light; sys; tot). Used by scripts/headline_numbers.py (Sec. 5.2).
+  SPARC Q=1 P2           published        m=1.0  N= 91: a0 = 1.280e-10, f =  6.83; sigma_ln: stat parts 0.038/0.078/0.097, sys 0.062, tot 0.115
+  SPARC Q=1 gas-dom P2   published        m=1.0  N= 35: a0 = 1.431e-10, f =  6.11; sigma_ln: stat parts 0.068/0.125/0.121, sys 0.062, tot 0.140
+  SPARC Q=1 TRGB/Ceph P2 published        m=1.0  N= 21: a0 = 1.335e-10, f =  6.56; sigma_ln: stat parts 0.052/0.100/0.088, sys 0.062, tot 0.117
+  SPARC Q=1 P2           consistent 67.4  m=1.0  N= 91: a0 = 1.237e-10, f =  7.07; sigma_ln: stat parts 0.039/0.080/0.101, sys 0.062, tot 0.118
+  SPARC Q=1 gas-dom P2   consistent 67.4  m=1.0  N= 35: a0 = 1.381e-10, f =  6.33; sigma_ln: stat parts 0.068/0.130/0.131, sys 0.062, tot 0.145
+  SPARC Q=1 TRGB/Ceph P2 consistent 67.4  m=1.0  N= 21: a0 = 1.335e-10, f =  6.56; sigma_ln: stat parts 0.052/0.100/0.088, sys 0.062, tot 0.117
+  SPARC Q=1 P2           consistent 70    m=1.0  N= 91: a0 = 1.257e-10, f =  7.23; sigma_ln: stat parts 0.038/0.079/0.099, sys 0.062, tot 0.117
+  SPARC Q=1 gas-dom P2   consistent 70    m=1.0  N= 35: a0 = 1.404e-10, f =  6.47; sigma_ln: stat parts 0.067/0.127/0.126, sys 0.062, tot 0.142
+  SPARC Q=1 TRGB/Ceph P2 consistent 70    m=1.0  N= 21: a0 = 1.335e-10, f =  6.81; sigma_ln: stat parts 0.052/0.100/0.088, sys 0.062, tot 0.117
+  SPARC Q=1 P2           consistent 73    m=1.0  N= 91: a0 = 1.280e-10, f =  7.40; sigma_ln: stat parts 0.038/0.078/0.097, sys 0.062, tot 0.115
+  SPARC Q=1 gas-dom P2   consistent 73    m=1.0  N= 35: a0 = 1.431e-10, f =  6.62; sigma_ln: stat parts 0.068/0.125/0.121, sys 0.062, tot 0.140
+  SPARC Q=1 TRGB/Ceph P2 consistent 73    m=1.0  N= 21: a0 = 1.335e-10, f =  7.10; sigma_ln: stat parts 0.052/0.100/0.088, sys 0.062, tot 0.117
+  SPARC Q=1 P2           published        m=0.38 N= 91: a0 = 1.232e-10, f =  7.10; sigma_ln: stat parts 0.041/0.078/0.097, sys 0.066, tot 0.117
+  SPARC Q=1 gas-dom P2   published        m=0.38 N= 35: a0 = 1.344e-10, f =  6.51; sigma_ln: stat parts 0.070/0.124/0.117, sys 0.066, tot 0.141
+  SPARC Q=1 TRGB/Ceph P2 published        m=0.38 N= 21: a0 = 1.268e-10, f =  6.90; sigma_ln: stat parts 0.054/0.098/0.090, sys 0.066, tot 0.118
+  SPARC Q=1 P2           consistent 67.4  m=0.38 N= 91: a0 = 1.190e-10, f =  7.36; sigma_ln: stat parts 0.041/0.081/0.101, sys 0.066, tot 0.121
+  SPARC Q=1 gas-dom P2   consistent 67.4  m=0.38 N= 35: a0 = 1.295e-10, f =  6.75; sigma_ln: stat parts 0.071/0.128/0.127, sys 0.066, tot 0.144
+  SPARC Q=1 TRGB/Ceph P2 consistent 67.4  m=0.38 N= 21: a0 = 1.268e-10, f =  6.90; sigma_ln: stat parts 0.054/0.098/0.090, sys 0.066, tot 0.118
+  SPARC Q=1 P2           consistent 70    m=0.38 N= 91: a0 = 1.209e-10, f =  7.52; sigma_ln: stat parts 0.041/0.080/0.099, sys 0.066, tot 0.119
+  SPARC Q=1 gas-dom P2   consistent 70    m=0.38 N= 35: a0 = 1.317e-10, f =  6.90; sigma_ln: stat parts 0.071/0.126/0.122, sys 0.066, tot 0.142
+  SPARC Q=1 TRGB/Ceph P2 consistent 70    m=0.38 N= 21: a0 = 1.268e-10, f =  7.17; sigma_ln: stat parts 0.054/0.098/0.090, sys 0.066, tot 0.118
+  SPARC Q=1 P2           consistent 73    m=0.38 N= 91: a0 = 1.232e-10, f =  7.69; sigma_ln: stat parts 0.041/0.078/0.097, sys 0.066, tot 0.117
+  SPARC Q=1 gas-dom P2   consistent 73    m=0.38 N= 35: a0 = 1.344e-10, f =  7.05; sigma_ln: stat parts 0.070/0.124/0.117, sys 0.066, tot 0.141
+  SPARC Q=1 TRGB/Ceph P2 consistent 73    m=0.38 N= 21: a0 = 1.268e-10, f =  7.47; sigma_ln: stat parts 0.054/0.098/0.090, sys 0.066, tot 0.118

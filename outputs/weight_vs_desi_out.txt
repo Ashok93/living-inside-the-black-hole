@@ -1,0 +1,7 @@
+Planck18 alone, LCDM         Omega_m meas 0.3153+-0.0073  ours 0.3146  pull -0.10 sigma   | dark matter/dark energy meas 0.3864 vs 0.3849
+LCDM DESI+CMB                Omega_m meas 0.3027+-0.0036  ours 0.3137  pull +3.05 sigma   | dark matter/dark energy meas 0.3631 vs 0.3849
+w0wa DESI+CMB                Omega_m meas 0.3530+-0.0210  ours 0.3190  pull -1.62 sigma   | dark matter/dark energy meas 0.4577 vs 0.3849
+w0wa DESI+CMB+Pantheon+      Omega_m meas 0.3114+-0.0057  ours 0.3144  pull +0.52 sigma   | dark matter/dark energy meas 0.3789 vs 0.3849
+w0wa DESI+CMB+Union3         Omega_m meas 0.3275+-0.0086  ours 0.3162  pull -1.32 sigma   | dark matter/dark energy meas 0.4082 vs 0.3849
+w0wa DESI+CMB+DESY5          Omega_m meas 0.3191+-0.0056  ours 0.3152  pull -0.69 sigma   | dark matter/dark energy meas 0.3928 vs 0.3849
+[0.000s]

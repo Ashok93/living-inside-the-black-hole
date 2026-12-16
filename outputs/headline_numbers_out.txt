@@ -1,0 +1,33 @@
+Planck 2018: H0 = 67.36 km/s/Mpc, Omega_Lambda = 0.6847; Lambda = 1.0891e-52 m^-2, sqrt(Lambda) = 1.0436e-26 m^-1
+
+=== the warmth
+  a0 = c^2 sqrt(Lambda)/2pi = 1.4928e-10 m/s^2;  T_N = 3.803e-30 K;  period 2pi/(c sqrt(Lambda)) = 63.6 Gyr
+  empty de Sitter: a0 = 8.6187e-11, T = 2.196e-30 K, period 110.2 Gyr
+  a0/(c H0) = 0.2281 = sqrt(3 OL)/2pi = 0.2281; empty 0.1317; classic 1/2pi = 0.1592; measured 1.20e-10/(c H0) = 0.1834
+  c H0/2pi = 1.0416e-10; c H0/6 = 1.0907e-10; c H0/a0 = 4.384
+  variant (pressure clock, Lambda_p = 0.869 Lambda): a0 = 1.3916e-10 (tests used 1.3926e-10, H0 = 67.4)
+  a0 ~ H(z) growth to z = 1 (LCDM, Omega_m = 0.3153): x1.791
+  deep BTFR normalisation A = 1/(G a0) = 50.5 Msun km^-4 s^4
+  over measured: +24.4% vs 1.20, +20.0% vs 1.244; pulls with the +-0.24 systematic: +1.22, +1.04; empty value: -1.41, -1.59
+
+=== the law's own deviation from Newton (m = 0.38, headline a0): log10(nu - 1)
+  Earth   : x = sqrt(y) =   6302.73, log10(nu-1) =  -1043.74
+  Saturn  : x = sqrt(y) =    660.87, log10(nu-1) =   -111.68
+  Neptune : x = sqrt(y) =    209.60, log10(nu-1) =    -36.71
+  1000 AU : x = sqrt(y) =      6.30, log10(nu-1) =     -1.72
+
+=== the weight
+  ell = 17.54 Gly;  M_N = 2.1630e+22 Msun;  M_dm(ell) = 2.1706e+22 Msun;  ratio 1.0035
+  2/(3 sqrt3) = 0.38490;  Omega_c/Omega_Lambda (Planck) = 0.3863;  2 G M_N/(c^2 ell) = 0.38490;  r_N = 1/sqrt(Lambda) = ell/sqrt3; 2 G M_N/c^2 = 0.6667 r_N = 0.3849 ell
+  a0 = c sqrt(3 sqrt3 G rho_dm/pi) = 1.4954e-10 (rho_dm = 2.2540e-27 kg/m^3); over the Lambda value: 1.00176
+  Omega_m predicted = 0.3146;  Omega_c/Omega_b = 5.351 (measured 5.364)
+  all matter inside ell over the limit: 1.196;  epoch (constant Lambda): z = 0.5 1.30, z = 1 3.08
+  other radii: Nariai radius 0.193, Hubble radius 0.569
+  [OK] a0 = 1.493e-10  1.4928e-10
+  [OK] weight mismatch about 0.2% in a0  1.00176
+
+=== one error standard: the calibrated SPARC protocol (per-galaxy nuisances), best fits and total errors
+  24 best fits (distance treatments x shapes x subsets): 1.190e-10 - 1.431e-10; total error (formal + jackknife + mass-to-light) 0.115 - 0.145 in ln a0
+  sqrt(Lambda) value: +0.30 to +2.33 sigma;  empty-universe sqrt(Lambda/3) value: -3.74 to -2.37 sigma
+
+CHECKS: 2/2 OK

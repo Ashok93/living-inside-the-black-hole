@@ -1,0 +1,152 @@
+% ======================================================================= 4 THE GALAXY LAW
+\section{The galaxy law: an echo along one extra direction}
+\label{sec:law}
+
+The galaxy theory is self-contained. Its postulates are G1--G4; everything in this section is derived from them, and $a_0$ enters
+only through the clock time $\tau_0$, which Sec.~\ref{sec:warmth} fixes from the premise. A membrane in a bulk with one large extra
+direction is the setting of brane-world gravity \cite{dvali2000}; here the extra direction carries an echo, not a graviton.
+
+\begin{keybox}[title={Postulates of the galaxy theory}]{violet}
+\small
+\begin{enumerate}[label=G\arabic*,leftmargin=2em]
+\item \textbf{Geometry.} Our three-dimensional space is a thin closed membrane (the wall) in a bulk with one large extra direction $z$,
+  plus a small compact circle.
+\item \textbf{The echo.} Each mass sends a static disturbance $u$ into the extra direction, where it diffuses, and it returns to the
+  wall:
+  \begin{equation}
+  D\,\partial_z^2u=s\,u\ \ (z>0),\qquad \lambda\,\partial_zu\big|_{0}=u(0)-g,\qquad g=\gN+u(L).
+  \label{eq:field}
+  \end{equation}
+  Here $D$ is the echo's diffusion constant, $\lambda$ the wall's absorption (Robin) length, set by the compact circle, and $L$ the
+  launch height at which the echo is read.
+\item \textbf{The clock.} The galaxy is an accelerated observer; its natural clock is its Unruh
+  rate, the first Matsubara frequency of the Unruh bath of its internal acceleration \cite{unruh1976}, $s=2\pi k_BT_U/\hbar=\gN/c$,
+  read in the system's free-fall frame. The bath in which the echo sits is read by a freely falling observer; its natural clock is the
+  full period of the bath's imaginary-time circle (one excursion, one side, one full return), and that period is the echo's renewal
+  time $\tau_0\equiv(L+\lambda)^2/D$. The echo exists only where that state is steady.
+\item \textbf{Dark matter.} Cold, collisionless dark matter exists, and the echo acts through it: it arranges the dark matter present
+  into the pattern the law needs. Systems without dark matter of their own (star clusters, wide binaries, tidal dwarfs) are
+  Newtonian.
+\end{enumerate}
+\end{keybox}
+
+\subsection{(i) The law from the first return}
+
+The bulk solution of \eqref{eq:field} that decays away from the wall is $u=Ae^{-\alpha z}$ with $\alpha=\sqrt{s/D}$. The wall condition gives
+$A=g/(1+\alpha\lambda)$, and the wall coupling gives $g=\gN+g\,e^{-\alpha L}/(1+\alpha\lambda)$. Hence
+\begin{equation}
+g=\frac{\gN}{1-E},\qquad E=\frac{e^{-\alpha L}}{1+\alpha\lambda},
+\label{eq:gE}
+\end{equation}
+where $E$ is the Laplace transform of the first-return density of a one-dimensional diffusion onto a partially absorbing wall: the
+factor $e^{-L\sqrt{s/D}}$ of the first return, softened by the wall's absorption. Measuring $\alpha$ in units of the total length,
+$x=\alpha(L+\lambda)$, and writing $m=L/(L+\lambda)$,
+\begin{equation}
+\boxed{\;g_{\rm obs}=\nu\!\left(\frac{\gN}{a_0}\right)\gN,\qquad \nu(y)=\frac{1}{1-E(\sqrt y)},\qquad E(x)=\frac{e^{-mx}}{1+(1-m)x}\;}
+\label{eq:law}
+\end{equation}
+with
+\begin{equation}
+y=x^2=s\,\tau_0=\frac{\gN}{a_0},\qquad a_0\equiv\frac{c}{\tau_0}=\frac{cD}{(L+\lambda)^2}.
+\label{eq:y}
+\end{equation}
+The factor $1/(1-E)=1+E+E^2+\dots$ is the sum over repeated returns. The law has one shape constant, $m$, and one scale, $a_0$.
+
+\subsection{(ii) The Newtonian limit}
+
+At high acceleration, $y\gg1$,
+\begin{equation}
+\nu-1=\frac{E}{1-E}\simeq\frac{e^{-m\sqrt y}}{(1-m)\sqrt y},
+\label{eq:newton}
+\end{equation}
+exponentially small. With $a_0=1.493\times10^{-10}$\,m\,s$^{-2}$ and $m=0.38$ the law's own deviation from Newton is $10^{-1044}$
+at the Earth's orbit, $10^{-112}$ at Saturn and $10^{-37}$ at Neptune. The Solar System is Newtonian to any precision; in addition it has
+no dark matter of its own to arrange (G4).
+
+\subsection{(iii) The deep limit and the baryonic Tully--Fisher relation}
+
+For every $m$, $E(0)=1$ and $E'(0)=-1$, and the second derivative gives the next term:
+\begin{equation}
+\nu(y)=\frac{1}{\sqrt y}+c_1+O(\sqrt y),\qquad c_1=\tfrac12\left[1+(1-m)^2\right].
+\label{eq:deep}
+\end{equation}
+So $g_{\rm obs}\to\sqrt{\gN a_0}$ in the deep regime, independent of $m$. Outside a galaxy of baryonic mass $M_b$, $\gN=GM_b/r^2$ and
+$g_{\rm obs}=V^2/r$, so the rotation speed becomes independent of radius:
+\begin{equation}
+\boxed{\;V^4=GM_b\,a_0=GM_b\,\frac{c^2\sqrt\Lambda}{2\pi}\;}
+\label{eq:btfr}
+\end{equation}
+using $a_0$ from Sec.~\ref{sec:warmth}. This is the baryonic Tully--Fisher relation (BTFR) with slope exactly 4, and with
+normalisation set by the cosmological constant: if the premise holds, galaxy rotation speeds are set by $\Lambda$.
+\begin{itemize}
+\item In the deep limit the normalisation is $A=M_b/V^4=1/(Ga_0)=50.5\,M_\odot\,{\rm km^{-4}\,s^4}$ for Planck's $\Lambda$.
+\item Galaxies' flat speeds are measured at finite accelerations, where the term $c_1$ in \eqref{eq:deep} matters. Evaluated galaxy by
+  galaxy from the baryons alone, at $m=1$ and with no further fit, the law gives the SPARC slope 3.74--3.82 against the measured
+  $3.85\pm0.09$, and a scatter of 0.025\,dex against the measured 0.025--0.026\,dex \cite{lelli2016,lelli2019}.
+\item For SPARC's gas-dominated galaxies the law predicts $A=43.4$, against $47\pm6$ measured for independent gas-rich galaxies
+  \cite{mcgaugh2012}. SPARC's own gas-dominated galaxies give 61.0, the SPARC amplitude offset of 0.15\,dex in $A$
+  (Sec.~\ref{sec:data}).
+\end{itemize}
+
+\subsection{(iv) Flat rotation curves need exactly one extra direction}
+
+In $d$ extra directions the probability of being back at the wall after a time $t$ falls as $t^{-d/2}$. For $d<2$ the walk is
+recurrent \cite{polya1921}, and the Laplace transform gives $1-E\propto s^{1-d/2}$, so
+\begin{equation}
+\nu\propto y^{d/2-1},\qquad g\propto\gN^{\,d/2},\qquad V\propto r^{(1-d)/2}.
+\label{eq:dim}
+\end{equation}
+Rotation curves are flat if and only if $d=1$. For $d=2$ the return is logarithmic, $1-E\propto1/\ln(1/s)$, and the boost grows only
+as $\ln(1/y)$; for $d>2$ the walk is transient, $1-E$ tends to a constant, and the echo only rescales $G$. The deep slope of SPARC's
+relation, fitted freely, is $0.484\pm0.009$, so $d=0.968\pm0.018$ (statistical): one extra direction. Newtonian gravity in a
+fractional number of dimensions gives MOND-like behaviour by a different route \cite{varieschi2020,varieschi2021}, and brane-world
+models have been fitted to rotation curves \cite{rahaman2008,gergely2011,kahil2009}; here the dimension count follows from the echo's
+return.
+
+\subsection{(v) The McGaugh--Lelli--Schombert function as a Bose--Einstein occupation}
+
+For a perfectly absorbing wall, $\lambda=0$ and $m=1$, and the law becomes
+\begin{equation}
+\boxed{\;\nu(y)=\frac{1}{1-e^{-\sqrt y}}=1+\frac{1}{e^{\sqrt y}-1}=1+f_{\rm BE}\!\left(\sqrt y\right)\;}
+\label{eq:mls}
+\end{equation}
+This is exactly the function McGaugh, Lelli and Schombert fit to the radial acceleration relation \cite{mcgaugh2016}, and as an
+identity it is $1$ plus a Bose--Einstein occupation $f_{\rm BE}(x)=1/(e^x-1)$. Pazy and Argaman obtained interpolating functions of
+this kind from quantum statistics on a holographic screen \cite{pazy2012,pazy2013}; here the form follows from the echo's first return.
+As an interpretation of the identity: with the clock of G3, $y=\hbar s/k_BT=2\pi T_U/T$, so the occupied mode has energy
+$\varepsilon=\sqrt{\hbar s\,k_BT}$, the geometric mean of the galaxy's clock quantum and the bath's thermal energy
+($\varepsilon/k_BT=\sqrt y$). Newton is the empty mode; the deep law is the classical (high-occupation) limit.
+
+SPARC's calibrated fit gives $m=0.38\pm0.09$ (formal; fitted at a fixed $a_0=1.39\times10^{-10}$). The wall absorbs partially, with $\lambda=(1-m)L/m\approx1.6\,L$,
+which broadens the transition ($c_1=0.692$ against 0.5) while leaving the deep limit and $a_0$ unchanged. The shape constant and $a_0$
+are only weakly degenerate: the McGaugh--Lelli--Schombert fit gives $1.20\times10^{-10}$ at $m=1$; our own SPARC fit with
+per-galaxy nuisances gives $1.244\pm0.056$ at $m=0.315$ (Sec.~\ref{sec:warmth}) and about $1.23$ at $m=0.38$. Figure~\ref{fig:rar} shows the law with the SPARC data.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.64\linewidth]{figs/fig_rar.pdf}
+\caption{The radial acceleration relation of SPARC (2693 points \cite{lelli2016,lelli2017}) with the law \eqref{eq:law} at
+$a_0=1.493\times10^{-10}$\,m\,s$^{-2}$ and $m=0.38$. With SPARC's mass-to-light ratios the points lie a median 0.061\,dex below the
+law, the SPARC amplitude offset.}
+\label{fig:rar}
+\end{figure}
+
+\subsection{(vi) The strong equivalence principle}
+
+The clock of G3 needs a stationary state, and a freely falling bound system has one: its internal motion plus the tide. A uniform
+field of any origin acts only on the system's barycentre and drops out of its internal dynamics. The clock therefore reads
+\begin{equation}
+s=\frac{\left|\,\gN-\langle\gN\rangle_{\rm sys}\right|}{c}=\frac{\left|\,g_{\rm N,int}+(\mathbf x\cdot\nabla)\,\mathbf g_{\rm host}+O(x^2)\right|}{c},
+\label{eq:sep}
+\end{equation}
+the internal field plus the host's tide (the change of the host's field $\mathbf g_{\rm host}$ across the system), with $\langle\gN\rangle_{\rm sys}$ the mass-weighted mean over the system. There is
+no external-field effect: a galaxy falling in a uniform external field obeys the same law as an isolated one. This is a
+theorem of the clock postulate, and it distinguishes the theory from MOND, which has an external-field effect.
+
+\subsection{(vii) The expanding universe: the echo is off}
+
+A thermal (KMS) state exists only with respect to a conserved, time-independent generator \cite{haag1967}. Around a source this can be
+rest, a uniform drift, or rigid rotation. In an expanding universe the unbound dark matter has no conserved generator: its
+Hamiltonian depends on time through the scale factor, and the Hubble flow is a time-dependent dilation, not a drift. Without a KMS state
+there is no clock and no echo. The echo is therefore exactly off in the matter and radiation eras and on linear scales today. Bound,
+virialised systems decouple from the expansion and keep the echo. The CMB, the baryon acoustic oscillations and linear growth therefore see plain cold dark matter.

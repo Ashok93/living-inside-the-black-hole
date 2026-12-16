@@ -1,0 +1,19 @@
+=== 1. Known case: constant dark energy never stops feeding ===
+  [OK] constant Lambda: future feeding grows without bound (∝ ln a)  to a=1e3: 5.66, to a=1e6: 11.38
+
+=== 2. If everything the parent ever eats sums to M_N: the parent's fraction today, m0 ===
+  [OK] our dark-energy law: late-time integrand slope -1/3 (closed-form tail valid)  -0.33333
+  our dark-energy law    today  20.08% of the maximum (future feeding = 3.98 x the past; closed-form tail 1.78% of the total) | weight 0.3849 x m0 = 0.0773 (Planck 0.3863 +- 0.0131) | ends at 4.98 x today's mass
+  DESI+CMB+Pantheon+     today  46.29% of the maximum (future feeding = 1.16 x the past; closed-form tail 0.00% of the total) | weight 0.3849 x m0 = 0.1782 (Planck 0.3863 +- 0.0131) | ends at 2.16 x today's mass
+  DESI+CMB+DESY5         today  51.58% of the maximum (future feeding = 0.94 x the past; closed-form tail 0.00% of the total) | weight 0.3849 x m0 = 0.1985 (Planck 0.3863 +- 0.0131) | ends at 1.94 x today's mass
+  DESI+CMB+Union3        today  55.90% of the maximum (future feeding = 0.79 x the past; closed-form tail 0.00% of the total) | weight 0.3849 x m0 = 0.2152 (Planck 0.3863 +- 0.0131) | ends at 1.79 x today's mass
+  [OK] single-quad value for our law (20.44% at AMAX = 1e5, no tail) recovered without the tail  20.44%
+  (a single quad's 100.00% for the three DESI fits is a quadrature miss: quad over a in [1, 1e5] returns ~1e-82)
+
+=== 3. What Planck's measured ratio allows: 0.3849 m0 >= 0.3863 - k sigma ===
+  1 sigma: m0 >= 0.9696  (97.0% grown); future feeding <= 3.1% of all past feeding; at today's rate (constant-Lambda past, t0 = 13.80 Gyr) that is used up in 0.43 Gyr; with our law's past 0.43 Gyr
+  2 sigma: m0 >= 0.9356  (93.6% grown); future feeding <= 6.9% of all past feeding; at today's rate (constant-Lambda past, t0 = 13.80 Gyr) that is used up in 0.95 Gyr; with our law's past 0.94 Gyr
+  [OK] 1 sigma / 2 sigma bounds: 0.970 / 0.936  0.9696 / 0.9356
+  [OK] every measured history, continued unchanged, overfeeds the parent (m0 < 0.936)  
+
+CHECKS: 5/5 OK   [0.1 s]

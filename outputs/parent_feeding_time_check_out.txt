@@ -1,0 +1,61 @@
+=== 1. Known cases ===
+  [OK] small M: T_hole/T_N -> 3M_N/4M  
+  [OK] M -> M_N: T_hole/T_N -> 1  
+  [OK] 0.9 M_N -> 1.232, 0.5 M_N -> 2.081 (Table 1)  
+  [OK] constant dark energy: steady feeding, M/M_N = t/t0 (z = 1)  0.4236 vs 0.4236
+  constant Lambda: H0 t0 = 0.9507; M/M_N at z = 1 equals t(z=1)/t0 = 0.424
+  [OK] matches a direct integration (DESI+CMB+Pantheon+, M/M_N at z = 1)  0.31894
+
+=== 2. The feeding parent: M(z)/M_N and a0(z)/a0(0) (P1 normalisation, nothing fitted) ===
+our dark-energy law (w = -1 - q/3)   M/M_N at z=0.4,1,1.2: 0.663 0.381 0.323 | a0(1)/a0(0)=2.606 rise 0.4->1.2=1.818 | a0(2)/a0(1)=1.880 a0(3)/a0(2)=1.653 | a0(2)/a0(0)=4.90 a0(3)/a0(0)=8.10
+constant Lambda (Planck 2018)        M/M_N at z=0.4,1,1.2: 0.679 0.424 0.371 | a0(1)/a0(0)=2.386 rise 0.4->1.2=1.652 | a0(2)/a0(1)=1.631 a0(3)/a0(2)=1.452 | a0(2)/a0(0)=3.89 a0(3)/a0(0)=5.65
+DESI+CMB+Pantheon+ w0wa              M/M_N at z=0.4,1,1.2: 0.620 0.319 0.261 | a0(1)/a0(0)=3.022 rise 0.4->1.2=2.060 | a0(2)/a0(1)=2.215 a0(3)/a0(2)=1.924 | a0(2)/a0(0)=6.69 a0(3)/a0(0)=12.88
+DESI+CMB+DESY5 w0wa                  M/M_N at z=0.4,1,1.2: 0.613 0.302 0.242 | a0(1)/a0(0)=3.168 rise 0.4->1.2=2.173 | a0(2)/a0(1)=2.415 a0(3)/a0(2)=2.096 | a0(2)/a0(0)=7.65 a0(3)/a0(0)=16.03
+DESI+CMB+Union3 w0wa                 M/M_N at z=0.4,1,1.2: 0.609 0.288 0.228 | a0(1)/a0(0)=3.290 rise 0.4->1.2=2.276 | a0(2)/a0(1)=2.612 a0(3)/a0(2)=2.267 | a0(2)/a0(0)=8.59 a0(3)/a0(0)=19.48
+  [OK] our law: a0(1)/a0(0) = 2.61, rise 1.818, a0(2)/a0(1) = 1.88, a0(3)/a0(2) = 1.65 (reference values)  
+  [OK] constant Lambda: 2.39, 1.652 (reference values)  
+  [OK] DESI+CMB+Pantheon+: 3.02, 2.060 (reference values)  
+
+=== 3. MUSE-DARK III against its own fitted a0(0) = 1.0 (calibration-free within the survey) ===
+  MUSE a0(1)/a0(0) = 2.590 [2.433-2.760] (95% corners); rise a0(1.2)/a0(0.4) = 1.778 [1.729-1.826]
+  our dark-energy law (w = -1 - q/3)   2.606 (inside)   rise 1.818 (inside)
+  constant Lambda (Planck 2018)        2.386 (outside)   rise 1.652 (outside)
+  DESI+CMB+Pantheon+ w0wa              3.022 (outside)   rise 2.060 (outside)
+  DESI+CMB+DESY5 w0wa                  3.168 (outside)   rise 2.173 (outside)
+  DESI+CMB+Union3 w0wa                 3.290 (outside)   rise 2.276 (outside)
+  [OK] our law inside both MUSE 95% ranges  
+
+=== 4. RC41 / CRISTAL bins (best-fit a0 / a0(0)) against the feeding parent ===
+  RC41, z 0.6-1.2      data 0.86  | ours x2.43 (1.94-2.99); Lambda x2.25 (1.86-2.66); P+ x2.77 (2.11-3.59); DESY5 x2.88 (2.15-3.82); U3 x2.97 (2.18-4.02);
+  RC41, z 1.2-2.5      data 0.54  | ours x4.50 (2.99-6.39); Lambda x3.65 (2.66-4.74); P+ x6.00 (3.59-9.43); DESY5 x6.76 (3.82-11.26); U3 x7.51 (4.02-13.17);
+  CRISTAL, z 4.4-5.7   data ~1    | ours x17.19 (14.09-21.21); Lambda x9.80 (8.47-11.43); P+ x35.22 (26.92-46.87); DESY5 x50.54 (37.17-70.13); U3 x70.02 (49.67-100.98);
+  our law, RC41, z 0.6-1.2     : x2.43 (x1.94-x2.99 across the bin) against 0.86
+  our law, RC41, z 1.2-2.5     : x4.50 (x2.99-x6.39 across the bin) against 0.54
+  our law, CRISTAL, z 4.4-5.7  : x17.19 (x14.09-x21.21 across the bin) against ~1
+
+=== 4b. Milgrom 2017 (arXiv:1703.06110): ~4 a0 at z ~ 2 'all but excluded' (six Genzel et al. 2017 discs) ===
+  our dark-energy law (w = -1 - q/3)   a0(2)/a0(0) = 4.90
+  constant Lambda (Planck 2018)        a0(2)/a0(0) = 3.89
+  DESI+CMB+Pantheon+ w0wa              a0(2)/a0(0) = 6.69
+  DESI+CMB+DESY5 w0wa                  a0(2)/a0(0) = 7.65
+  DESI+CMB+Union3 w0wa                 a0(2)/a0(0) = 8.59
+  our law at the six redshifts: z 0.854: 2.35, z 1.500: 3.64, z 1.613: 3.91, z 2.196: 5.46, z 2.242: 5.59, z 2.383: 6.02
+  reference: a0 ~ (1+z)^(3/2) gives 5.20 at z = 2 (Milgrom: excluded)
+  [OK] our law a0(2)/a0(0) = 4.90; constant Lambda 3.89  
+
+=== 5. When the feeding peaked (our law: d ln rho_DE / d ln a = q = 0) ===
+  our law: feeding rate (rho_DE) peaked at z = 0.693 (q = 0, onset of acceleration); q0 = -0.393; rho_DE(z=1)/rho_DE0 = 1.105, rho_DE(z=3)/rho_DE0 = 0.877
+  DESI+CMB+Pantheon+: rho_DE peaked at z = 0.354 (w = -1)
+  DESI+CMB+DESY5: rho_DE peaked at z = 0.405 (w = -1)
+  DESI+CMB+Union3: rho_DE peaked at z = 0.440 (w = -1)
+
+=== 6. Curves for Fig. 6 (a0(z)/a0(0)) ===
+  z = 0.0: ours  1.000  Lambda  1.000  P+  1.000  DESY5  1.000  U3  1.000
+  z = 0.5: ours  1.788  Lambda  1.736  P+  1.918  DESY5  1.945  U3  1.965
+  z = 1.0: ours  2.606  Lambda  2.386  P+  3.022  DESY5  3.168  U3  3.290
+  z = 1.5: ours  3.640  Lambda  3.104  P+  4.584  DESY5  5.010  U3  5.403
+  z = 2.0: ours  4.901  Lambda  3.890  P+  6.693  DESY5  7.651  U3  8.593
+  z = 2.5: ours  6.388  Lambda  4.739  P+  9.432  DESY5 11.264  U3 13.170
+  z = 3.0: ours  8.101  Lambda  5.647  P+ 12.878  DESY5 16.033  U3 19.477
+
+CHECKS: 10/10 OK   [0.66 s]
