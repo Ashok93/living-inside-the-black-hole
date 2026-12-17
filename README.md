@@ -1,6 +1,7 @@
 # Living Inside the Black Hole: The Weight, the Warmth and the Flush
 
-Code and data for the paper of the same title ([paper/main.pdf](paper/main.pdf); draft, not peer reviewed).
+Code and data for the paper of the same title ([paper/main.pdf](paper/main.pdf); preprint on Zenodo,
+[doi:10.5281/zenodo.25328134](https://doi.org/10.5281/zenodo.25328134); not peer reviewed).
 
 The paper takes one premise: our universe lives inside the largest black hole a universe with dark energy can hold (the
 Nariai hole), at full size now. With no fitted parameter it derives:
@@ -80,8 +81,8 @@ dates. Published numbers are hard-coded in the scripts, each with its citation i
 
 ## How to cite
 
-A. Muralidharan, *Living Inside the Black Hole: The Weight, the Warmth and the Flush* (draft, 2026).
-Zenodo DOI: to be added.
+A. Muralidharan, *Living Inside the Black Hole: The Weight, the Warmth and the Flush*, preprint v1.0 (2026),
+[doi:10.5281/zenodo.25328134](https://doi.org/10.5281/zenodo.25328134).
 
 ## Licence
 
